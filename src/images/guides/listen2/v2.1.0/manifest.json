@@ -406,9 +406,9 @@
       "height": 960,
       "kind": "wide",
       "section": "text-display",
-      "alt": "Book layout on an iPad: the chapter set as a page with justified, hyphenated text, the spoken word highlighted, beside the library sidebar and the Listening panel.",
-      "caption": "Page layout set to Book on an iPad.",
-      "source": "Listen2-store-shots-2026-11-29/Listen2-iPad-13-landscape-dark/book-playing.png"
+      "alt": "Book layout on an iPad in landscape. Between the library sidebar and the Listening panel, the chapter is set as one page with justified, hyphenated lines and a page number at the foot, and the word being spoken is highlighted.",
+      "caption": "Page layout set to Book on an iPad. With both side panels open, one page fits; close them and you get two.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPad-Pro-13-dark/book-playing.png"
     },
     {
       "id": "mac-library",
@@ -442,38 +442,72 @@
       "alt": "The Voice Library in a Mac window. Filters for language, engine and quality sit in a column on the left, the voice list in the middle, and the selected voice's page on the right, with its sample, its profile sliders and the Model switch.",
       "caption": "Voices on a Mac: filters, list and the voice's page side by side.",
       "source": "Listen2-store-shots-2026-11-29/Listen2-Mac/voice-library-window.png"
-    }
-  ],
-  "pending": [
+    },
     {
       "id": "book-iphone",
+      "file": "book-iphone.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
       "section": "text-display",
-      "want": "iPhone upright in Book: one page above the dock",
-      "source": "iPhone-18-Pro-Max-reflow-dark (M3 design shots, not on the M1)"
+      "alt": "Book layout on an iPhone held upright, with the controls hidden. One page of Alice's Adventures in Wonderland fills the screen, set like a printed page with hyphenated lines and a page number at the foot, and the word being spoken is highlighted. The small player floats at the bottom with Pause, the voice Graham, the speed 1.0x and an arrow to bring the full controls back.",
+      "caption": "Book on an iPhone: one page at a time. With the small player, the page grows to fill the room.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/book-iphone-portrait.png"
     },
     {
       "id": "mac-reader",
+      "file": "mac-reader.webp",
+      "width": 1400,
+      "height": 879,
+      "kind": "wide",
       "section": "devices",
-      "want": "Mac reader in Book, two pages with the Listening inspector",
-      "source": "Listen2-Mac/reader-playing-book-two-up-listening-inspector.png (retake pending)"
+      "alt": "The Mac reader in Book with two pages side by side, playing. The sidebar on the left lists Documents, Collections and Voices and the books being read. Figure slips sit between paragraphs, and the spoken words are highlighted on the right-hand page. On the right, the inspector's Listening tab shows the progress bar, Pause, the voice Graham, the speed ruler, the sleep timer, More listening settings and a short list of keyboard shortcuts.",
+      "caption": "A Mac window: the sidebar, two pages, and the Listening inspector.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-Mac/reader-playing-book-two-up-listening-inspector.png"
     },
     {
       "id": "mac-floating-player",
+      "file": "mac-floating-player.webp",
+      "width": 1400,
+      "height": 879,
+      "kind": "wide",
       "section": "devices",
-      "want": "Mac reader with the inspector closed and the small player floating over the page",
-      "source": "none yet"
+      "alt": "The Mac reader with the sidebar and the inspector closed. The two pages are centred in the window, and a small player floats at the foot of the page with Pause, the voice Graham, the speed and an arrow to show more controls.",
+      "caption": "With the inspector closed, the small player floats over the page.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-Mac/mac-reader-small-player.png"
     },
     {
-      "id": "duo-laptop",
+      "id": "mac-preparing-audio",
+      "file": "mac-preparing-audio.webp",
+      "width": 900,
+      "height": 238,
+      "kind": "crop",
       "section": "devices",
-      "want": "iPhone Duo half open as a laptop: pages above the fold, control deck below",
-      "source": "iPhone-Duo-half-open-laptop-dark (retake pending)"
+      "alt": "The foot of two book pages in a Mac window, with no controls showing. A small capsule between the pages holds a pink waveform and the words Preparing audio.",
+      "caption": "Preparing audio, with Text only and the inspector closed.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-Mac/mac-preparing-audio-text-only.png (crop 900x238+1243+1640)"
     },
     {
       "id": "duo-book",
+      "file": "duo-book.webp",
+      "width": 1280,
+      "height": 900,
+      "kind": "wide",
       "section": "devices",
-      "want": "iPhone Duo half open as a book: pages on the halves, listening deck on the far half",
-      "source": "iPhone-Duo-half-open-book-dark (retake pending)"
+      "alt": "An iPhone Duo half open like a book. The left half shows a page of Alice with the spoken words highlighted and a figure slip. The right half is the listening deck: the progress bar, the voice Graham, the sleep timer, Pause between previous and next, the speed ruler, text size, Skip by set to Paragraph, Follow set to By page, and Pronunciation rules. The vertical toolbar runs down the right edge.",
+      "caption": "The Duo held like a book: the page on one half, the listening deck on the other.",
+      "source": "Listen2-store-shots-2026-11-29/iPhone-Duo-half-open-book-dark/book-fold-full.png"
+    },
+    {
+      "id": "duo-laptop",
+      "file": "duo-laptop.webp",
+      "width": 700,
+      "height": 995,
+      "kind": "phone",
+      "section": "devices",
+      "alt": "An iPhone Duo half open like a laptop. The top half shows a page of Alice ending above the fold, with the spoken words highlighted. The bottom half is the control deck: the progress bar, the voice Graham, the sleep timer, previous, a large orange Pause and next, the speed ruler, text size, Skip by, Follow and Pronunciation rules.",
+      "caption": "The Duo held like a laptop: the page above the fold, the controls below.",
+      "source": "Listen2-store-shots-2026-11-29/iPhone-Duo-half-open-laptop-dark/laptop-full.png"
     }
   ]
 }
