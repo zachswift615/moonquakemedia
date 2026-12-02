@@ -146,6 +146,38 @@ module.exports = function(eleventyConfig) {
     return `<figure style="margin:2em 0;">${body}${cap}</figure>`;
   });
 
+  // A Listen2 user-guide screenshot: `{% l2shot "reader-iphone" %}`, or several side by side:
+  // `{% l2shots "highlight-word", "highlight-line" %}`. The alt text, caption and size live in
+  // src/images/guides/listen2/<version>/manifest.json, one place for each image, so the same set
+  // can be reused (for example in a bundled EPUB of the guide). Rendered on one line, because a line
+  // break inside an HTML block ends it in Markdown. The guide's text never depends on an image.
+  const l2Manifests = new Map();
+  const l2Image = (id, version) => {
+    if (!l2Manifests.has(version)) {
+      const file = path.join(__dirname, "src/images/guides/listen2", version, "manifest.json");
+      const list = JSON.parse(fs.readFileSync(file, "utf8")).images;
+      l2Manifests.set(version, new Map(list.map((e) => [e.id, e])));
+    }
+    const e = l2Manifests.get(version).get(id);
+    if (!e) throw new Error(`l2shot: no image "${id}" in the ${version} manifest`);
+    return e;
+  };
+  const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+  const l2Img = (e, version) =>
+    `<img class="guide-screenshot" src="/images/guides/listen2/${version}/${e.file}" alt="${esc(e.alt)}" width="${e.width}" height="${e.height}" loading="lazy" decoding="async">`;
+  const l2Cap = (e) => e.caption ? `<figcaption class="guide-figcaption">${e.caption}</figcaption>` : "";
+  eleventyConfig.addShortcode("l2shot", function(id, version = "v2.1.0") {
+    const e = l2Image(id, version);
+    const kind = e.kind === "wide" ? " guide-figure-wide" : e.kind === "crop" ? " guide-figure-crop" : "";
+    return `<figure class="guide-figure${kind}">${l2Img(e, version)}${l2Cap(e)}</figure>`;
+  });
+  eleventyConfig.addShortcode("l2shots", function(...ids) {
+    const version = "v2.1.0";
+    const items = ids.map((id) => l2Image(id, version))
+      .map((e) => `<figure class="guide-figure-item">${l2Img(e, version)}${l2Cap(e)}</figure>`).join("");
+    return `<div class="guide-figure-row">${items}</div>`;
+  });
+
   // Last-modified date for the sitemap: the newest commit touching the page's source or any
   // layout it names. Falls back to the build date (no git, or a shallow CI clone).
   const { execFileSync } = require('child_process');

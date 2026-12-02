@@ -993,3 +993,17 @@
 .mq-prose .guide-figure-row .guide-screenshot {
   max-width: 260px;
 }
+
+/* A crop of part of a phone screen: wider than a full phone shot, narrower than a window */
+.mq-prose .guide-figure-crop .guide-screenshot {
+  max-width: 420px;
+}
+
+/* One picture with its caption inside a side-by-side row */
+.guide-figure-item {
+  @apply flex flex-col items-center m-0;
+}
+
+.mq-prose .guide-figure-row .guide-figure-item .guide-screenshot {
+  max-width: 220px;
+}

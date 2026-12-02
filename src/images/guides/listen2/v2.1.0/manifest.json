@@ -1,0 +1,479 @@
+{
+  "guide": "listen2",
+  "version": "v2.1.0",
+  "note": "One entry per image: file, alt text, visible caption, guide section id, source screenshot. The guide's l2shot shortcode reads this file, so alt text lives here only.",
+  "images": [
+    {
+      "id": "library-iphone",
+      "file": "library-iphone.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "library",
+      "alt": "The Library on an iPhone. At the top are the Settings gear, a Sort and view button and an Add button, then the title Library and a switch between Documents and Collections. Below is a list of books, each with a small cover, its title, a type tag such as EPUB and when it was added. A search field floats at the bottom of the screen.",
+      "caption": "The Library. Documents and Collections share one screen; the search field sits at the bottom, under your thumb.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/library-list.png"
+    },
+    {
+      "id": "library-add-menu",
+      "file": "library-add-menu.webp",
+      "width": 900,
+      "height": 518,
+      "kind": "crop",
+      "section": "importing",
+      "alt": "The Add menu open at the top right of the Library, with three choices: Paste from Clipboard, Import File and Import from Link.",
+      "caption": "Add, at the top right of the Library.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/library-add-menu.png (crop 1320x760+0+120)"
+    },
+    {
+      "id": "library-sort-view",
+      "file": "library-sort-view.webp",
+      "width": 900,
+      "height": 1050,
+      "kind": "crop",
+      "section": "library",
+      "alt": "The Sort and view sheet. Under View, a three-part switch reads List, Grid and Compact Grid, with List selected. Under Sort by is a list: Recent, Title A to Z, Title Z to A, Newest First and Oldest First, with Oldest First checked.",
+      "caption": "Sort and view: one sheet for the layout and the order.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/library-sort-sheet.png (crop 1320x1540+0+1328)"
+    },
+    {
+      "id": "reader-iphone",
+      "file": "reader-iphone.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "reader",
+      "alt": "The reader on an iPhone with the Paper page, playing. Across the top is a glass bar: a back arrow to the Library, the chapter and percentage, then Bookmark, Search, Contents and Display. The text fills the page, and the word being spoken has a yellow highlight. At the bottom is the listening dock: the voice name, the speed, a moon for the sleep timer and the Navigate button on top; a progress bar with elapsed time, the book title and time left; and the previous paragraph, Pause and next paragraph buttons.",
+      "caption": "The reader: the top bar above the text, the listening dock below it.",
+      "source": "Listen2-design-shots/top-fade/iPhone-18-Pro-Max-reader-playing-AFTER.png (crop 1320x2868+0+110)"
+    },
+    {
+      "id": "reader-small-player",
+      "file": "reader-small-player.webp",
+      "width": 900,
+      "height": 355,
+      "kind": "crop",
+      "section": "reader",
+      "alt": "The bottom of the reader after a tap on the page. The full dock is gone, and a small rounded player floats over the text with a Play button, the voice name, the speed and an upward arrow that brings the full controls back.",
+      "caption": "The small player. Tap the page to swap between it and the full controls.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/reader-small-player.png (crop 1320x520+0+2348)"
+    },
+    {
+      "id": "listen-sheet",
+      "file": "listen-sheet.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "reader",
+      "alt": "The Listen sheet. Under Voice is the current voice, Graham, with Change, and a row for Graham's settings set to Default. Under Speed is a number field showing 1.0 and a ruler marked from 0.5 to 1.5. Under Sleep timer are Off, 15 min, 30 min and Custom. At the bottom is More listening settings, summarised as pauses 0.3 seconds, 13 rules, figures and cues.",
+      "caption": "Listen: voice, speed, sleep timer, and everything else one row down.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/reader-audio-settings-1.png"
+    },
+    {
+      "id": "display-sheet",
+      "file": "display-sheet.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "text-display",
+      "alt": "The Display sheet. Highlight while reading offers Word, Line, Sentence and Off, with Word selected and a switch for the line band behind the word turned on. Follow the spoken word offers Page by page or Keep centered. When you tap the page offers Small player or Text only. Below are text size with a slider and a field showing 21 points, line spacing from 1.0 to 2.0 with 1.25 selected, Font set to Atkinson Hyperlegible, and Letter spacing and line length.",
+      "caption": "Display: how the page looks and how it follows the voice.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/reader-display-settings-1.png"
+    },
+    {
+      "id": "speed-ruler",
+      "file": "speed-ruler.webp",
+      "width": 900,
+      "height": 559,
+      "kind": "crop",
+      "section": "playback",
+      "alt": "The speed control: a number field showing 1.0 with an x after it, above a ruler with tick marks from 0.5 to 1.5 and a pink line at 1.0.",
+      "caption": "Drag the ruler in steps of 0.05, or type the speed you want.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/reader-speed.png (crop 1320x820+0+2048)"
+    },
+    {
+      "id": "navigate-sheet",
+      "file": "navigate-sheet.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "reader",
+      "alt": "The Navigate sheet. At the top are Jump to playback position, described as where Play starts, and Jump back, dimmed with No earlier place yet. Under Go to a place in the book is a slider set to 50 percent with a matching number field and a Go to 50% button. Under Skip buttons move by, Paragraph is selected over Sentence.",
+      "caption": "Navigate: back to the voice, back to where you were, or anywhere by percentage.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/navigate-go.png"
+    },
+    {
+      "id": "preparing-audio",
+      "file": "preparing-audio.webp",
+      "width": 900,
+      "height": 286,
+      "kind": "crop",
+      "section": "playback",
+      "alt": "The bottom of the page in Text only, with a small capsule floating over the text. It holds a pink waveform and the words Preparing audio.",
+      "caption": "Preparing audio, when no controls are on screen.",
+      "source": "Listen2-design-shots/mac-floating-player/quiet-loading-text-only.png (crop 1320x420+0+2448)"
+    },
+    {
+      "id": "highlight-word",
+      "file": "highlight-word.webp",
+      "width": 700,
+      "height": 477,
+      "kind": "row",
+      "section": "highlighting",
+      "alt": "Word mode: in a paragraph of dark-page text, one word has a blue highlight behind it, and a faint band runs behind the whole line it sits on.",
+      "caption": "Word, with the line band.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/highlight-word.png (crop 1320x900+0+420)"
+    },
+    {
+      "id": "highlight-line",
+      "file": "highlight-line.webp",
+      "width": 700,
+      "height": 477,
+      "kind": "row",
+      "section": "highlighting",
+      "alt": "Line mode: the same paragraph with a faint band behind the line being read and no highlight on any single word.",
+      "caption": "Line.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/highlight-line.png (crop 1320x900+0+420)"
+    },
+    {
+      "id": "highlight-sentence",
+      "file": "highlight-sentence.webp",
+      "width": 700,
+      "height": 477,
+      "kind": "row",
+      "section": "highlighting",
+      "alt": "Sentence mode: the same paragraph with the whole sentence being read tinted, across five lines.",
+      "caption": "Sentence.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/highlight-sentence.png (crop 1320x900+0+420)"
+    },
+    {
+      "id": "contents-sheet",
+      "file": "contents-sheet.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "bookmarks-search",
+      "alt": "The Contents sheet for Alice's Adventures in Wonderland. A switch at the top reads Contents and Bookmarks 1. Under a Search chapters field, a line says 12 chapters, 2 hours 24 minutes left at 1.0x. Finished chapters have a check mark; the current chapter, III, A Caucus-Race and a Long Tale, is marked Now with 11 minutes left; later chapters show how long each one takes.",
+      "caption": "Contents: finished chapters are checked, the current one says Now, and each one shows its listening time.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/toc-contents-1.png"
+    },
+    {
+      "id": "bookmarks-sheet",
+      "file": "bookmarks-sheet.webp",
+      "width": 900,
+      "height": 900,
+      "kind": "crop",
+      "section": "bookmarks-search",
+      "alt": "The Bookmarks side of the same sheet. A button reads Remove the bookmark here. Below it is one bookmark, quoting Chapter III, with Chapter III, 15 percent, Today. A note says Tap a bookmark to go there. Swipe left to remove it.",
+      "caption": "Bookmarks, in the same sheet as Contents.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/toc-bookmarks.png (crop 1320x1320+0+0)"
+    },
+    {
+      "id": "search-sheet",
+      "file": "search-sheet.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "bookmarks-search",
+      "alt": "The Search sheet with Rabbit typed in the field. A line reads 42 results across the book, with a strip of marks showing where in the book they fall and where you are. Below, each result shows its chapter and percentage and a line of text with the word Rabbit in blue.",
+      "caption": "Search: every match, and a strip that shows where in the book they cluster.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/search-results.png"
+    },
+    {
+      "id": "figure-marker",
+      "file": "figure-marker.webp",
+      "width": 900,
+      "height": 409,
+      "kind": "crop",
+      "section": "figure-descriptions",
+      "alt": "A figure slip between two paragraphs of a book: a small thumbnail of a drawing, the label Figure 1, Described, the start of its description, and an arrow.",
+      "caption": "A described figure sits between paragraphs as a slip. Tap it to open the figure.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/figure-marker-described.png (crop 1320x600+0+1050)"
+    },
+    {
+      "id": "figure-sheet",
+      "file": "figure-sheet.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "figure-descriptions",
+      "alt": "The figure sheet. The header reads Figure 1 of 3, Chapter I, with a Done button. A switch offers Description and Figure, with Description selected. Beside a small thumbnail, the description reads: A pen drawing of the White Rabbit in a waistcoat, checking a large pocket watch as he hurries past. Tall grass frames him on both sides. Below, a note says Written on this iPhone, may be wrong, and at the bottom are previous sentence, a large orange Play button and next sentence.",
+      "caption": "The figure sheet: the description, read in your voice, with the figure one tap away.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/figure-sheet-description.png"
+    },
+    {
+      "id": "figure-viewer",
+      "file": "figure-viewer.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "figure-descriptions",
+      "alt": "A figure shown full screen on black: a simple drawing of a rabbit with a pocket watch. A floating bar at the top holds Done, an orange Pause button and Text.",
+      "caption": "The figure full screen. The description keeps playing.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/figure-viewer.png"
+    },
+    {
+      "id": "figure-offer",
+      "file": "figure-offer.webp",
+      "width": 600,
+      "height": 909,
+      "kind": "phone",
+      "section": "figure-descriptions",
+      "alt": "The Describe the figures sheet. It says this book has 3 figures and that a vision model on this iPhone can write a description of each one. How much detail offers Brief, Standard and Detailed, with Brief selected and an example of what Brief sounds like. Which figures offers All 3 or From here, 3.",
+      "caption": "The offer to describe a book's figures, with an example for each level of detail.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/figure-offer.png (crop 1320x2000+0+0)"
+    },
+    {
+      "id": "voice-library",
+      "file": "voice-library.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "voices",
+      "alt": "The Voices screen. Under a search field with a filter button is a removable English chip, and a line reading 109 voices in English, 34 on this iPhone. A card invites you to Create a Listen2 Voice. Below, under On this iPhone, each voice row has a drawn face, the voice name, its language, the engine, its state, a pink play button for a sample and an arrow to its page. Graham is marked In use.",
+      "caption": "The Voice Library. Every row has a sample button and opens to the voice's own page.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/voice-library-1.png"
+    },
+    {
+      "id": "voice-page",
+      "file": "voice-page.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "voices",
+      "alt": "The page for Alfie, a Phonon voice in English (GB). A drawn face sits above the name. Under Listen first is a sample button. An orange button reads Download, 130 MB. Under About this voice are the engine, the language and the size, and a short note that the voice is natural and quick and reads without the internet once downloaded.",
+      "caption": "A voice's page: hear it, download it, and see what it is.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/voice-page-1.png"
+    },
+    {
+      "id": "voice-picker",
+      "file": "voice-picker.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "voices",
+      "alt": "The Choose a voice sheet from the reader, with a search field, a filter button and an English chip. It lists 34 voices on this iPhone. Graham is highlighted as In use, and each row has a play button for a sample.",
+      "caption": "Choose a voice, from the reader. It is the same list as the Voice Library.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/voice-picker-1.png"
+    },
+    {
+      "id": "voice-look",
+      "file": "voice-look.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "voices",
+      "alt": "Graham's look. A large drawn face sits above Shuffle and Back to the original. A row of tabs reads Face, Skin, Hair, Hair color, Eyes and Nose, and a grid of face shapes lets you choose one. A note says Only the picture changes, not the voice.",
+      "caption": "Change a voice's picture. Only the picture changes, not the voice.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/voice-look.png"
+    },
+    {
+      "id": "model-switch",
+      "file": "model-switch.webp",
+      "width": 900,
+      "height": 327,
+      "kind": "crop",
+      "section": "voices",
+      "alt": "The Model setting: a two-part switch with Efficient selected and Universal beside it, and a line underneath: Same voices, easiest on the battery on this iPhone.",
+      "caption": "The Model switch for Listen2 voices.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/reader-listen-voice-1.png (crop 1320x480+0+2020)"
+    },
+    {
+      "id": "pronunciation-rule",
+      "file": "pronunciation-rule.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "pronunciation",
+      "alt": "The New pronunciation rule sheet, with the keyboard up. A Word or phrase field is at the top. Under Read it as, tagged Every voice, a switch offers Sounds Like, Replace and Delete, with Sounds Like selected, and a field with the example SEER-shuh. A line explains: spell the word the way it sounds, hyphens between the parts, the loudest part in capitals. A Save rule button sits above the keyboard.",
+      "caption": "A pronunciation rule. Fix Pronunciation fills in the word for you.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/pronunciation-rule-new.png"
+    },
+    {
+      "id": "sound-key",
+      "file": "sound-key.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "pronunciation",
+      "alt": "The Sound Key. Under How it works: write the word the way it sounds, one part at a time; put hyphens between the parts and write the loudest part in capitals, as in SEER-shuh, NY-kee and nuh-WIN. Below, a table of vowels pairs each spelling with example words, such as ee with see and meet, and ay with day and late.",
+      "caption": "The Sound Key: how to spell a sound so the voice says it.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/pronunciation-sound-key-1.png"
+    },
+    {
+      "id": "collections-list",
+      "file": "collections-list.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "collections",
+      "alt": "The Library with Collections selected. Under Recent are two collections, The History of Love with 9 items and Greenland Sovereignty and Territorial Integrity with 11 items, each with a cover, and a New Collection button.",
+      "caption": "Collections, the other half of the Library.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/collections-list.png"
+    },
+    {
+      "id": "collection-detail",
+      "file": "collection-detail.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "collections",
+      "alt": "A collection's page: Greenland Sovereignty and Territorial Integrity, 11 items, 5 documents, 36 minutes. A wide orange Play button says Start from the beginning. Under In this collection, narrated introductions in pink, with italic summaries, alternate with documents, each showing its type and listening time.",
+      "caption": "A collection's page. One orange button plays from where you stopped.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/collection-detail-greenland-1.png"
+    },
+    {
+      "id": "settings-iphone",
+      "file": "settings-iphone.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "text-display",
+      "alt": "Settings on an iPhone. A search field sits at the top, then a Listen2 Pro card marked Unlocked. The groups are Listening (Voices, showing Graham, and Playback, showing 1.0x), Reading (Reading and display, showing 21 pt; Accessibility, showing VoiceOver reader; Documents, showing PDF import and figures), and Your library (iCloud and backup, showing Off; About and help).",
+      "caption": "Settings: seven groups, each row showing its current value.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/settings-1.png"
+    },
+    {
+      "id": "loading-launch",
+      "file": "loading-launch.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "getting-started",
+      "alt": "The Listen2 start screen: the Listen2 mark and name in the middle, a pink waveform, and the line Warming up the voice engine. At the bottom a small green label reads Runs on this iPhone.",
+      "caption": "The first moments after you open Listen2.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/loading-launch.png"
+    },
+    {
+      "id": "loading-import",
+      "file": "loading-import.webp",
+      "width": 900,
+      "height": 518,
+      "kind": "crop",
+      "section": "importing",
+      "alt": "An import card over the Library. It reads Importing, Field Notes on Birdsong.pdf, with a progress bar, Page 48 of 212, About 1 min, the line Checking for unusual layouts, and a Cancel import button.",
+      "caption": "Importing a PDF: the page it is on, the time left, and Cancel.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPhone-18-Pro-Max-dark/loading-import.png (crop 1320x760+0+1010)"
+    },
+    {
+      "id": "ipad-reader",
+      "file": "ipad-reader.webp",
+      "width": 1280,
+      "height": 960,
+      "kind": "wide",
+      "section": "devices",
+      "alt": "Listen2 on an iPad in landscape, playing. On the left is the library sidebar with Documents, Collections and Voices and a list of recent books. In the middle is the book, with the word being spoken highlighted. On the right is the Listening panel: the progress bar, the previous, Pause and next buttons, the voice with Change and its settings, the speed ruler, the sleep timer and More listening settings.",
+      "caption": "iPad: library on the left, the book in the middle, listening on the right.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPad-13-landscape-dark/shell-reader-playing.png"
+    },
+    {
+      "id": "ipad-contents-pane",
+      "file": "ipad-contents-pane.webp",
+      "width": 1280,
+      "height": 960,
+      "kind": "wide",
+      "section": "devices",
+      "alt": "The iPad with Contents open in the left pane, beside the book. The pane has Contents, Bookmarks and Search tabs and the chapter list, with the current chapter marked. The Listening panel stays on the right.",
+      "caption": "Contents, Bookmarks and Search open beside the book, not over it.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPad-13-landscape-dark/pane-contents.png"
+    },
+    {
+      "id": "ipad-display-pane",
+      "file": "ipad-display-pane.webp",
+      "width": 1280,
+      "height": 960,
+      "kind": "wide",
+      "section": "devices",
+      "alt": "The iPad with Display open over the text side of the screen. A preview at the top shows a few lines of the book with the current highlight. Below are Page layout (Scroll or Book), Highlight while reading, Follow the spoken word, When you tap the page and text size. The library sidebar and the Listening panel stay in place.",
+      "caption": "Display on an iPad previews each change on real text.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPad-13-landscape-dark/display-over-text.png"
+    },
+    {
+      "id": "ipad-rail",
+      "file": "ipad-rail.webp",
+      "width": 1280,
+      "height": 960,
+      "kind": "wide",
+      "section": "devices",
+      "alt": "The iPad with the Listening panel closed. A narrow rail in the right margin keeps the voice, an orange Play button, next, the speed and the time left. The book takes the space the panel used.",
+      "caption": "With the panel closed, a thin rail keeps the controls in the margin.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPad-13-landscape-dark/panel-rail.png"
+    },
+    {
+      "id": "ipad-book",
+      "file": "ipad-book.webp",
+      "width": 1280,
+      "height": 960,
+      "kind": "wide",
+      "section": "text-display",
+      "alt": "Book layout on an iPad: the chapter set as a page with justified, hyphenated text, the spoken word highlighted, beside the library sidebar and the Listening panel.",
+      "caption": "Page layout set to Book on an iPad.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-iPad-13-landscape-dark/book-playing.png"
+    },
+    {
+      "id": "mac-library",
+      "file": "mac-library.webp",
+      "width": 1400,
+      "height": 879,
+      "kind": "wide",
+      "section": "devices",
+      "alt": "Listen2 on a Mac. A source list on the left holds Documents, Collections and Voices. The library is a table with columns for title, type, progress, length and last opened, with one row selected. An inspector on the right shows the selected book's cover, its title, an orange Continue at 1% button and details such as length, progress, bookmarks and the date added.",
+      "caption": "The Mac library: a sortable table, with the selected book in the inspector.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-Mac/library-table.png"
+    },
+    {
+      "id": "mac-settings",
+      "file": "mac-settings.webp",
+      "width": 1200,
+      "height": 900,
+      "kind": "wide",
+      "section": "devices",
+      "alt": "The Mac Settings window, with a row of tabs across the top: Voices, Playback, Display, Accessibility, Documents, iCloud, About and Pro. The Display tab is open at Reading and display, with Highlight while reading, When you tap the page, Page layout set to Book, and the text settings.",
+      "caption": "On a Mac, Settings is its own window, with a tab for each group.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-Mac/settings-display.png"
+    },
+    {
+      "id": "mac-voices",
+      "file": "mac-voices.webp",
+      "width": 1400,
+      "height": 879,
+      "kind": "wide",
+      "section": "devices",
+      "alt": "The Voice Library in a Mac window. Filters for language, engine and quality sit in a column on the left, the voice list in the middle, and the selected voice's page on the right, with its sample, its profile sliders and the Model switch.",
+      "caption": "Voices on a Mac: filters, list and the voice's page side by side.",
+      "source": "Listen2-store-shots-2026-11-29/Listen2-Mac/voice-library-window.png"
+    }
+  ],
+  "pending": [
+    {
+      "id": "book-iphone",
+      "section": "text-display",
+      "want": "iPhone upright in Book: one page above the dock",
+      "source": "iPhone-18-Pro-Max-reflow-dark (M3 design shots, not on the M1)"
+    },
+    {
+      "id": "mac-reader",
+      "section": "devices",
+      "want": "Mac reader in Book, two pages with the Listening inspector",
+      "source": "Listen2-Mac/reader-playing-book-two-up-listening-inspector.png (retake pending)"
+    },
+    {
+      "id": "mac-floating-player",
+      "section": "devices",
+      "want": "Mac reader with the inspector closed and the small player floating over the page",
+      "source": "none yet"
+    },
+    {
+      "id": "duo-laptop",
+      "section": "devices",
+      "want": "iPhone Duo half open as a laptop: pages above the fold, control deck below",
+      "source": "iPhone-Duo-half-open-laptop-dark (retake pending)"
+    },
+    {
+      "id": "duo-book",
+      "section": "devices",
+      "want": "iPhone Duo half open as a book: pages on the halves, listening deck on the far half",
+      "source": "iPhone-Duo-half-open-book-dark (retake pending)"
+    }
+  ]
+}
