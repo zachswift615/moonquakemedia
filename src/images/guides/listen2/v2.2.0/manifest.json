@@ -1,7 +1,7 @@
 {
   "guide": "listen2",
   "version": "v2.2.0",
-  "note": "Screenshots new in the 2.2 guide. Earlier images still come from v2.1.0 (the shortcode default). Made with magick from the design-tour shots of the feat/2.2 integration build (2026-12-04), before the margin tick fix; the tick in original-pages is on the right line. Wanted: Theme row and Make your own, EPUB Original layout and Markdown Formatted (after the EPUB branch merges).",
+  "note": "Screenshots new in the 2.2 guide. Earlier images still come from v2.1.0 (the shortcode default). Made with magick from the design-tour shots of feat/2.2 (2026-12-04 integration build; the theme, EPUB and Markdown shots from the verify run, 2026-12-05, iPhone 18 Pro Max simulator).",
   "images": [
     {
       "id": "original-display",
@@ -46,23 +46,62 @@
       "alt": "The research paper with Page colour set to Match theme, on the Night theme. The page is now dark gray with light text, a shade lighter than the black around it. The figure keeps its colored boxes and arrows. The spoken word, synthesize, has a light blue outline.",
       "caption": "Match theme repaints the page in your theme and keeps color figures as printed.",
       "source": "Listen2-design-shots/integration-2.2/Listen2-iPhone-18-Pro-Max-dark-theme-night/original-match-theme.png"
-    }
-  ],
-  "pending": [
+    },
+    {
+      "id": "display-sheet",
+      "file": "display-sheet.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "text-display",
+      "alt": "The Display sheet over an EPUB, on the Night theme. Show this book as offers Reading text, selected, or Original layout, with the help line: Plain text in your font and size. Best for small screens and large text. Page layout offers Scroll or Book. Highlight while reading offers Word, Line, Sentence and Off, with Word selected and a switch for the line band behind the word turned on. The Theme row shows Night (selected), Paper, Sepia and Black, each a small page with a highlighted word, and a New theme tile. Follow the spoken word is below.",
+      "caption": "Display: Show this book as, Page layout, Highlight while reading and the Theme row.",
+      "source": "Listen2-design-shots/verify-2.2/Listen2-iPhone-18-Pro-Max-dark/theme-display-full.png"
+    },
     {
       "id": "theme-maker",
+      "file": "theme-maker.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
       "section": "text-display",
-      "note": "Make your own with a readable pair, and the refused pair with the Use #... fix. Source: ThemeSnapshotTests renders or a design tour."
+      "alt": "Make your own, with a dark blue page and cream text. The preview shows three lines of a book with the word them highlighted in amber and its line in a blue band. Under it: Text on page 11.9:1 and On highlight 5.5:1, both with a check mark, and: Both pass the 4.5:1 reading line. Listen2 picked the highlight and band. Then rows of swatches for Page and Text with hex fields, two highlight colors and three line band colors that pass, the name Dusk, and an orange Save theme button.",
+      "caption": "Make your own: pick a page and a text color, and Listen2 offers only highlights that pass.",
+      "source": "Listen2-design-shots/verify-2.2/Listen2-iPhone-18-Pro-Max-dark/theme-maker.png"
+    },
+    {
+      "id": "theme-refused",
+      "file": "theme-refused.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "text-display",
+      "alt": "Make your own with a cream page F3EBDD and pale tan text C9B89A. The preview text is faint. A warning card says: Not readable. This text is too close to the page colour to read. It is 1.6:1; reading needs 4.5:1. A button under it reads: Use #6F6555, the nearest text that passes. Highlight and Line band both say None until the text passes, and Save theme is dimmed.",
+      "caption": "Text you could not read is refused, with the reason and the nearest color that passes.",
+      "source": "Listen2-design-shots/verify-2.2/Listen2-iPhone-18-Pro-Max-dark/theme-maker-refused.png"
     },
     {
       "id": "epub-original-layout",
+      "file": "epub-original-layout.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
       "section": "original-views",
-      "note": "Alice in Original layout, Sepia, word highlighted. Source: design tour testRichView, after the EPUB branch merges."
+      "alt": "An EPUB in Original layout on the Sepia theme. The top bar reads the book's title over EPUB, Original layout. The chapter title How Valentine's Day Became the Holiday of Love is set large in the publisher's bold serif, and the paragraphs below are in its book face. The spoken word, sources, is highlighted in yellow behind the letters, and its line has a light band. The listening dock is at the bottom, playing.",
+      "caption": "Original layout: the publisher's fonts and headings, in your theme, with the word highlighted.",
+      "source": "Listen2-design-shots/verify-2.2/Listen2-iPhone-18-Pro-Max-dark-theme-sepia/rich-layout-playing.png"
     },
     {
       "id": "markdown-formatted",
+      "file": "markdown-formatted.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
       "section": "original-views",
-      "note": "A Markdown document in Formatted: headings, table, code block label."
+      "alt": "A Markdown note, Tide Notes, in Formatted on the Night theme. The top bar reads Markdown, Formatted. A large heading, a paragraph with bold and italic words and a footnote number, a second heading What to pack, a bulleted list with a word in code font, a table with Time, Height and Note columns, and a quote in gray. The spoken word in the list is highlighted in blue, with a band on its line.",
+      "caption": "Formatted: your Markdown with its headings, lists, tables and code.",
+      "source": "Listen2-design-shots/verify-2.2/Listen2-iPhone-18-Pro-Max-dark/rich-formatted-playing.png"
     }
-  ]
+  ],
+  "pending": []
 }
