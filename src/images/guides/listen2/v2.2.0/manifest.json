@@ -1,0 +1,68 @@
+{
+  "guide": "listen2",
+  "version": "v2.2.0",
+  "note": "Screenshots new in the 2.2 guide. Earlier images still come from v2.1.0 (the shortcode default). Made with magick from the design-tour shots of the feat/2.2 integration build (2026-12-04), before the margin tick fix; the tick in original-pages is on the right line. Wanted: Theme row and Make your own, EPUB Original layout and Markdown Formatted (after the EPUB branch merges).",
+  "images": [
+    {
+      "id": "original-display",
+      "file": "original-display.webp",
+      "width": 800,
+      "height": 921,
+      "kind": "crop",
+      "section": "original-views",
+      "alt": "The Display sheet over a PDF in the Sepia theme. Under Show this book as, Original pages is selected next to Reading text, with the help line: The PDF exactly as it was printed. Under Highlight while reading, Word is selected next to Sentence and Off, with a note that on pages the word gets an outline, then a Line mark in the margin switch, turned on. At the bottom, the Theme row shows Night, Paper, Sepia (selected) and Black, each a small page with a highlighted word, and a plus tile for a new theme.",
+      "caption": "Display for a PDF: Show this book as, Highlight while reading and the Theme row.",
+      "source": "Listen2-design-shots/integration-2.2/Listen2-iPhone-18-Pro-Max-dark-theme-sepia/original-display.png"
+    },
+    {
+      "id": "original-pages",
+      "file": "original-pages.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "original-views",
+      "alt": "A research paper shown as its printed page, on the Night theme. The top bar reads sparc-paper, PDF, Original pages. The white page fills the screen with two columns of small type and a figure. In the abstract, the word articulatory has a blue outline, and a small blue mark in the left margin sits beside its line. A Follow button is at the bottom right of the page, PAGE 1 OF 14 is under it, and the listening dock shows Graham at 1.5x, playing.",
+      "caption": "Original pages: the spoken word gets an outline, and a mark in the margin shows the line.",
+      "source": "Listen2-design-shots/integration-2.2/Listen2-iPhone-18-Pro-Max-dark-theme-night/original-playing.png"
+    },
+    {
+      "id": "original-follow",
+      "file": "original-follow.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "original-views",
+      "alt": "The same page with Follow on, in the Sepia theme. The page is zoomed in so the print is as large as reader text, and only part of each line fits across the screen. The word production. has a blue outline. A small map of the whole page sits in the lower right corner, above the Follow button, which is outlined in blue to show it is on.",
+      "caption": "Follow zooms to your text size and moves with the voice. The map in the corner shows where you are on the page.",
+      "source": "Listen2-design-shots/integration-2.2/Listen2-iPhone-18-Pro-Max-dark-theme-sepia/original-follow.png"
+    },
+    {
+      "id": "original-match-theme",
+      "file": "original-match-theme.webp",
+      "width": 600,
+      "height": 1304,
+      "kind": "phone",
+      "section": "original-views",
+      "alt": "The research paper with Page colour set to Match theme, on the Night theme. The page is now dark gray with light text, a shade lighter than the black around it. The figure keeps its colored boxes and arrows. The spoken word, synthesize, has a light blue outline.",
+      "caption": "Match theme repaints the page in your theme and keeps color figures as printed.",
+      "source": "Listen2-design-shots/integration-2.2/Listen2-iPhone-18-Pro-Max-dark-theme-night/original-match-theme.png"
+    }
+  ],
+  "pending": [
+    {
+      "id": "theme-maker",
+      "section": "text-display",
+      "note": "Make your own with a readable pair, and the refused pair with the Use #... fix. Source: ThemeSnapshotTests renders or a design tour."
+    },
+    {
+      "id": "epub-original-layout",
+      "section": "original-views",
+      "note": "Alice in Original layout, Sepia, word highlighted. Source: design tour testRichView, after the EPUB branch merges."
+    },
+    {
+      "id": "markdown-formatted",
+      "section": "original-views",
+      "note": "A Markdown document in Formatted: headings, table, code block label."
+    }
+  ]
+}
