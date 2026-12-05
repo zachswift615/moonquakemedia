@@ -10,7 +10,7 @@
       "height": 921,
       "kind": "crop",
       "section": "original-views",
-      "alt": "The Display sheet over a PDF in the Sepia theme. Under Show this book as, Original pages is selected next to Reading text, with the help line: The PDF exactly as it was printed. Under Highlight while reading, Word is selected next to Sentence and Off, with a note that on pages the word gets an outline, then a Line mark in the margin switch, turned on. At the bottom, the Theme row shows Night, Paper, Sepia (selected) and Black, each a small page with a highlighted word, and a plus tile for a new theme.",
+      "alt": "The Display sheet over a PDF in the Sepia theme. Under Show this book as, Original pages is selected next to Reading text, with the help line: The PDF exactly as it was printed. Under Highlight while reading, Word is selected next to Sentence and Off, with a note that on pages the word gets an outline, then a switch to mark the line in the margin, turned on. At the bottom, the Theme row shows Night, Paper, Sepia (selected) and Black, each a small page with a highlighted word, and a plus tile for a new theme.",
       "caption": "Display for a PDF: Show this book as, Highlight while reading and the Theme row.",
       "source": "Listen2-design-shots/integration-2.2/Listen2-iPhone-18-Pro-Max-dark-theme-sepia/original-display.png"
     },
@@ -32,8 +32,8 @@
       "height": 1304,
       "kind": "phone",
       "section": "original-views",
-      "alt": "A PDF page with Follow the spoken line set to Zoom to the line, in the Night theme. The page is zoomed in so the print is as large as reader text, and only part of each line fits across the screen. The word speakers has a blue outline. A small map of the whole page sits in the lower right corner, above the listening dock.",
-      "caption": "Zoom to the line zooms to your text size and moves with the voice. The map in the corner shows where you are on the page.",
+      "alt": "A PDF page with Follow the spoken line set to Close-up, in the Night theme. The page is zoomed in so the print is as large as reader text, and only part of each line fits across the screen. The word speakers has a blue outline. A small map of the whole page sits in the lower right corner, above the listening dock.",
+      "caption": "Close-up zooms in to your text size and moves along each line with the voice. The map in the corner shows where you are on the page.",
       "source": "Listen2-design-shots/Listen2-iPhone-18-Pro-Max-dark/original-follow-resumed.png"
     },
     {
