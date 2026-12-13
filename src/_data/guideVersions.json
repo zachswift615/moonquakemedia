@@ -1,5 +1,6 @@
 {
   "listen2": [
+    { "version": "v2.3.0", "label": "v2.3.0 (beta)", "status": "beta" },
     { "version": "v2.2.0", "label": "v2.2.0", "status": "latest" },
     { "version": "v2.1.0", "label": "v2.1.0", "status": "legacy" },
     { "version": "v2.0.0", "label": "v2.0.0", "status": "legacy" },
