@@ -32,7 +32,8 @@ themeColor: "#0B0B0C"
     "{{ site.url }}/assets/listen2/web/library-grid.webp",
     "{{ site.url }}/assets/listen2/web/voice-library.webp",
     "{{ site.url }}/assets/listen2/web/paper-reader.webp",
-    "{{ site.url }}/assets/listen2/web/ipad-reader.webp"
+    "{{ site.url }}/assets/listen2/web/ipad-reader.webp",
+    "{{ site.url }}/assets/listen2/web/original-layout-ipad.webp"
   ],
   "offers": {
     "@type": "Offer",
@@ -71,6 +72,14 @@ themeColor: "#0B0B0C"
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "iPhone and iPad running iOS 18.2 or later. The Listen2 Voices, Phonon, Supertonic and Apple's voices all work on any supported device. Listen2 picks the version of its own voice model that suits your device's memory."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I see the original pages while I listen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A PDF can show its original pages, an EPUB its publisher's layout, and a Markdown file its headings, lists and tables. Each word is marked as it is read: a thin outline on a PDF page, and a highlight in the others. You choose the view for each book under Show this book as, in Display, and you can go back to plain reading text at any time."
       }
     },
     {
@@ -158,6 +167,7 @@ details[open] summary::after{content:"\2212" / ""}
       </a>
       <div style="flex: 1"></div>
       <div class="l2-navlinks" style="display: flex; gap: 4px 20px; flex-wrap: wrap; font-size: 16px">
+        <a href="#pages" style="color: #D4D4D0; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px">Original pages</a>
         <a href="#new" style="color: #D4D4D0; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px">New in 2.0</a>
         <a href="#highlight" style="color: #D4D4D0; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px">Features</a>
         <a href="#voices" style="color: #D4D4D0; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px">Voices</a>
@@ -189,6 +199,8 @@ details[open] summary::after{content:"\2212" / ""}
         <p style="margin: 12px 0 0; text-align: center; font-size: 15px; color: #A3A3A0">Tap the video to hear the voice.</p>
       </div>
     </section>
+
+    {% include "components/listen2-2/original-views.njk" %}
 
     {% include "components/listen2-2/whats-new.njk" %}
 
@@ -556,6 +568,10 @@ details[open] summary::after{content:"\2212" / ""}
       <details style="border-bottom: 1px solid #2A2A2D; padding: 18px 0">
         <summary style="font-size: 20px; font-weight: 700; padding: 10px 0; display: block">Which devices does it run on?</summary>
         <p style="margin: 12px 0 0; font-size: 17px; line-height: 1.6; color: #D4D4D0">iPhone and iPad running iOS 18.2 or later. The Listen2 Voices, Phonon, Supertonic and Apple's voices all work on any supported device. Listen2 picks the version of its own voice model that suits your device's memory.</p>
+      </details>
+      <details style="border-bottom: 1px solid #2A2A2D; padding: 18px 0">
+        <summary style="font-size: 20px; font-weight: 700; padding: 10px 0; display: block">Can I see the original pages while I listen?</summary>
+        <p style="margin: 12px 0 0; font-size: 17px; line-height: 1.6; color: #D4D4D0">Yes. A PDF can show its original pages, an EPUB its publisher's layout, and a Markdown file its headings, lists and tables. Each word is marked as it is read: a thin outline on a PDF page, and a highlight in the others. You choose the view for each book under Show this book as, in Display, and you can go back to plain reading text at any time.</p>
       </details>
       <details style="border-bottom: 1px solid #2A2A2D; padding: 18px 0">
         <summary style="font-size: 20px; font-weight: 700; padding: 10px 0; display: block">Which languages are there?</summary>
