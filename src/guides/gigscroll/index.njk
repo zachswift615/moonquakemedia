@@ -1,6 +1,12 @@
 ---
 layout: false
-permalink: /guides/gigscroll/
+# Installed GigScroll versions open /guide.html from Settings.
+guidePaths: ["/guides/gigscroll/", "/guide.html"]
+pagination:
+  data: guidePaths
+  size: 1
+  alias: guidePath
+permalink: "{{ guidePath }}"
 eleventyExcludeFromCollections: true
 ---
 <!DOCTYPE html>
