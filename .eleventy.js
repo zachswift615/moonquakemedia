@@ -197,6 +197,11 @@ module.exports = function(eleventyConfig) {
     return lastmodCache.get(key);
   });
 
+  // Keep the synth guide and media byte-for-byte, including its standalone HTML.
+  eleventyConfig.addPassthroughCopy({ "src/_includes/substansive-public": "substansive" });
+  eleventyConfig.addGlobalData("hasSynthFilm", () =>
+    fs.existsSync("src/_includes/substansive-public/media/orbit.mp4"));
+
   // Copy static assets
   eleventyConfig.addPassthroughCopy("src/images");
   eleventyConfig.addPassthroughCopy("src/assets");
