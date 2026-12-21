@@ -1,10 +1,10 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const song=$('audio'),toggle=$('play'),seek=document.querySelector('.scrub input');
-const tracks=[...document.querySelectorAll('.track')];
+const peaks=JSON.parse(song.dataset.peaks);
 const wave=document.querySelector('canvas'), ink=wave.getContext('2d');
 const video=document.querySelector('.panel'),hero=document.querySelector('.film video');
-let peaks=[],active=-1,length=0;
+let duration=Number(song.dataset.duration);
 function time(n){return Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')}
 function draw(){
  const w=wave.clientWidth,h=wave.clientHeight,scale=window.devicePixelRatio||1;
@@ -21,41 +21,34 @@ function draw(){
 }
 function update(){
  const now=song.currentTime||0;
- seek.value=length?now*1000/length:0;
- $('time').textContent=time(now)+' / '+time(length);
- seek.setAttribute('aria-valuetext',time(now)+' of '+time(length));draw();
+ seek.value=duration?now*1000/duration:0;
+ $('time').textContent=time(now)+' / '+time(duration);
+ seek.setAttribute('aria-valuetext',time(now)+' of '+time(duration));draw();
 }
 function reflect(){
  const isPaused=song.paused;
  toggle.textContent=isPaused?'▶':'Ⅱ';
- toggle.setAttribute('aria-label',(isPaused?'Play ':'Pause ')+$('current').textContent);
+ toggle.setAttribute('aria-label',isPaused?'Play Dark Ana':'Pause Dark Ana');
 }
 function play(){
+ $('note').textContent='';
  video.pause();
  song.play().catch(e=>{if(e.name!=='AbortError')$('note').textContent='Playback unavailable. Try reloading the page.'});
 }
-function select(i){
- song.pause();active=i;
- tracks.forEach((t,j)=>t.setAttribute('aria-pressed',String(i===j)));
- const t=tracks[i].dataset;
- song.src=t.src;length=+t.duration;peaks=JSON.parse(t.peaks);
- $('current').textContent=t.title;$('note').textContent=t.note;
- update();reflect();
-}
-tracks.forEach((t,i)=>t.onclick=()=>{if(i!==active)select(i);song.paused?play():song.pause()});
 toggle.onclick=()=>song.paused?play():song.pause();
-song.onloadedmetadata=()=>{length=song.duration;update()};
+song.onloadedmetadata=()=>{duration=song.duration;update()};
 song.onplay=song.onpause=reflect;song.ontimeupdate=update;
-seek.oninput=()=>{song.currentTime=seek.value*length/1000;update()};
+seek.oninput=()=>{song.currentTime=seek.value*duration/1000;update()};
 video.onplay=()=>song.pause();
 new ResizeObserver(draw).observe(wave);
-select(0);
+update();reflect();
 if(hero){
  const button=$('motion');
- const set=()=>{button.textContent=hero.paused?'Play film':'Pause film'};
+ const set=()=>{
+  button.classList.toggle('playing',!hero.paused);
+  button.setAttribute('aria-label',hero.paused?'Play instrument video':'Pause instrument video');
+ };
  hero.onplay=hero.onpause=set;
  button.onclick=()=>hero.paused?hero.play().catch(set):hero.pause();
-
-
  set();
 }
