@@ -1,5 +1,14 @@
 [
   {
+    "slug": "substansive",
+    "name": "Substansive",
+    "tagline": "An eight-voice synthesizer with a step sequencer and four effects slots",
+    "icon": "/substansive/assets/app-icon.png",
+    "status": "available",
+    "statusText": "Available Now",
+    "url": "/substansive/"
+  },
+  {
     "slug": "loom",
     "name": "LOOM",
     "tagline": "A loop station that plays itself",

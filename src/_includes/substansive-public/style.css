@@ -55,3 +55,21 @@ h1{font-size:14.5vw;margin-bottom:22px}.film video,.film img{aspect-ratio:1.6}.f
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 
 .links{display:flex;gap:24px;font-size:14px}footer>div{flex-wrap:wrap;gap:22px}
+
+.installers,.release-meta{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.installers{margin:22px 0 14px}.installers .primary{margin:0;gap:16px}
+.installers span,.release-meta{font:500 12px/1.45 Mono,monospace}
+.release-meta{color:var(--soft);gap:6px 20px}
+.release-meta a,.listen-link,.versions main a:not(.primary){color:var(--fg);text-decoration:underline;text-underline-offset:4px}
+.listen-link{display:inline-block;margin-top:15px;font-size:15px}
+.versions .wrap{max-width:860px}
+.versions main{padding-block:clamp(52px,8vw,106px)}
+.versions h1{font-size:clamp(44px,10vw,106px);margin-bottom:20px}
+.versions h2{font-size:clamp(34px,6vw,52px);margin-top:68px}
+.versions article{padding:32px 0;border-top:1px solid var(--line)}
+.versions h3{margin:10px 0 20px}
+.versions article p,.versions details{margin-top:12px;color:var(--soft)}
+.versions summary{cursor:pointer;font-size:14px}
+.versions code,.versions article a{overflow-wrap:anywhere}
+.versions code{display:block;padding:14px;background:#222225}
+.links{flex-wrap:wrap;gap:12px 22px}

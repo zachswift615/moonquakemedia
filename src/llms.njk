@@ -32,7 +32,7 @@ Listen2 is a text to speech app for iPhone and iPad (iOS 18.2 or later) that rea
 
 ## Other apps
 {% for app in apps %}{% if app.slug != "loom" and app.slug != "listen2" %}
-- [{{ app.name }}]({{ site.url }}/apps/{{ app.slug }}/): {{ app.tagline | safe }}{% endif %}{% endfor %}
+- [{{ app.name }}]({{ site.url }}{{ app.url or ("/apps/" + app.slug + "/") }}): {{ app.tagline | safe }}{% endif %}{% endfor %}
 
 ## Blog
 

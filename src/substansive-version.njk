@@ -1,0 +1,43 @@
+---
+title: Substansive downloads and release notes
+permalink: /substansive/version/index.html
+---
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }} | Moonquake Media</title>
+<meta name="description" content="Download Substansive installers, check the latest version and read the release notes.">
+<link rel="canonical" href="{{ site.url }}/substansive/version/">
+<link rel="icon" href="../assets/app-icon.png" type="image/png">
+<link rel="stylesheet" href="../style.css">
+</head><body class="versions">
+<header class="wrap"><a class="brand" href="/"><img src="../assets/icon.svg" width="30" height="30" alt="">Moonquake</a>
+<a href="../">← Substansive</a></header>
+<main class="wrap">
+<p class="tag"><i></i> Substansive</p>
+<h1>Downloads<span>.</span></h1>
+<p class="desc">Latest release · {{ substansiveReleases.latest.version }}</p>
+<div class="installers">
+{% for file in substansiveReleases.downloads %}
+<a class="primary" href="{{ file.downloadUrl }}">Download for {{ file.platform }} <span>{{ file.version }} · {{ file.size }}</span></a>
+{% endfor %}
+</div>
+<p>For help getting started, open the <a href="../manual/">user manual</a>.</p>
+<h2>Release notes</h2>
+{% for release in substansiveReleases.all %}
+<article id="v{{ release.version }}">
+<p class="tag">{{ release.date }}</p>
+<h3>Substansive {{ release.version }}</h3>
+{% if release.version == "1.0.0" %}<p>Initial release.</p>{% endif %}
+{% for file in [release.mac, release.windows] %}
+{% if file %}
+<p><a href="{{ file.url }}">{{ file.name }}</a> · {{ file.size }}{% if file.checksumUrl %} · <a href="{{ file.checksumUrl }}">Checksum file</a>{% endif %}</p>
+{% if file.checksum %}<details><summary>SHA-256 for {{ file.platform }}</summary><code>{{ file.checksum }}</code></details>{% endif %}
+{% endif %}
+{% endfor %}
+<p><a href="{{ release.url }}">View release on GitHub ↗</a></p>
+</article>
+{% endfor %}
+</main>
+<footer class="wrap"><div><a href="../">← Back to Substansive</a><a href="mailto:support@moonquakemedia.com">Support</a></div></footer>
+</body></html>
