@@ -1,19 +1,19 @@
 ---
 robots: "noindex, nofollow"
 eleventyExcludeFromCollections: true
-title: Terms of Use - Substansive Synth
+title: Terms of Use - Substansive
 layout: layouts/terms.njk
 slug: substansive
-appName: Substansive Synth
+appName: Substansive
 appStoreId: false
 backUrl: /substansive/
 lastUpdated: December 19, 2026
-summary: "A one-time purchase gives you a perpetual licence to use the purchased version of Substansive Synth. You can release music made with it. Keep your licence and recovery key private."
+summary: "A one-time purchase gives you a perpetual licence to use the purchased version of Substansive. You can release music made with it. Keep your licence and recovery key private."
 ---
 
 ## Using the instrument
 
-These terms cover the standalone instrument, plug-ins and factory sounds provided by Moonquake Media. You can evaluate Substansive Synth for 14 days by choosing Start 14-day trial. The standalone and plug-in share the trial on your computer.
+These terms cover the standalone instrument, plug-ins and factory sounds provided by Moonquake Media. You can evaluate Substansive for 14 days by choosing Start 14-day trial. The standalone and plug-in share the trial on your computer.
 
 When you buy a licence, Moonquake Media grants you a non-exclusive, perpetual right to install and use the purchased version of the instrument for your own music and audio production. You can use its sounds in personal and commercial recordings, compositions and performances. You keep your rights in your own work.
 

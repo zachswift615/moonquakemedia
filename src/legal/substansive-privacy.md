@@ -1,9 +1,9 @@
 ---
 robots: "noindex, nofollow"
 eleventyExcludeFromCollections: true
-title: Privacy Policy - Substansive Synth
+title: Privacy Policy - Substansive
 slug: substansive
-appName: Substansive Synth
+appName: Substansive
 appStoreId: false
 backUrl: /substansive/
 lastUpdated: December 19, 2026
