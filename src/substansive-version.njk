@@ -9,7 +9,7 @@ permalink: /substansive/version/index.html
 <meta name="description" content="Download Substansive installers, check the latest version and read the release notes.">
 <link rel="canonical" href="{{ site.url }}/substansive/version/">
 <link rel="icon" href="../assets/app-icon.png" type="image/png">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=3">
 </head><body class="versions">
 <header class="wrap"><a class="brand" href="/"><img src="../assets/icon.svg" width="30" height="30" alt="">Moonquake</a>
 <a href="../">← Substansive</a></header>
@@ -21,6 +21,7 @@ permalink: /substansive/version/index.html
 {% for file in substansiveReleases.downloads %}
 <a class="primary" href="{{ file.downloadUrl }}">Download for {{ file.platform }} <span>{{ file.version }} · {{ file.size }}</span></a>
 {% endfor %}
+{% include "substansive-purchase.njk" %}
 </div>
 <p>For help getting started, open the <a href="../manual/">user manual</a>.</p>
 <h2>Release notes</h2>

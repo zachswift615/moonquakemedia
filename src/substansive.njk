@@ -15,7 +15,7 @@ permalink: /substansive/
 <meta property="og:image" content="https://moonquakemedia.com/substansive/media/orbit.jpg">
 <link rel="icon" href="assets/app-icon.png" type="image/png">
 <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-<link rel="stylesheet" href="style.css?v=2"><script src="player.js?v=2" defer></script></head>
+<link rel="stylesheet" href="style.css?v=3"><script src="player.js?v=2" defer></script></head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap"><a href="/" class="brand" aria-label="Moonquake home"><img src="assets/icon.svg" width="30" height="30" alt="">Moonquake</a>
@@ -29,8 +29,9 @@ permalink: /substansive/
 {% for file in substansiveReleases.downloads %}
 <a class="primary" href="{{ file.downloadUrl }}">Download for {{ file.platform }} <span>{{ file.version }} ↓</span></a>
 {% endfor %}
+{% include "substansive-purchase.njk" %}
 </div>
-<div class="release-meta"><span>14-day trial · $39 USD once</span><a href="version/">All versions ↗</a></div>
+<div class="release-meta"><span>14-day free trial</span><a href="version/">All versions ↗</a></div>
 <a class="listen-link" href="#listen">▶ Listen to Dark Ana</a></div>
 </section>
 <figure class="film wrap" aria-label="Substansive in the studio">
@@ -67,7 +68,10 @@ permalink: /substansive/
 </div></section></div>
 <section id="support" class="wrap pair">
 <div><p class="tag"><b>03</b> Studio guide</p><h2>Get playing.</h2><p class="desc">Explore 75 factory sounds. Start with the oscillators, then try layering voices and building a pattern in the sequencer.</p>
-<a class="primary" href="manual/">Read the manual ↗</a></div>
+<div class="installers">
+<a class="primary" href="manual/">Read the manual ↗</a>
+{% include "substansive-purchase.njk" %}
+</div></div>
 <div class="specs">
 {% if substansiveReleases.hasWindows %}<div><h3>Windows</h3><p>Standalone with ASIO® support · VST3</p>
 <div class="asio"><img width="90" height="58" src="assets/asio-white.svg" alt="ASIO Compatible"><p>ASIO is a registered trademark of Steinberg Media Technologies GmbH.</p></div></div>{% endif %}
