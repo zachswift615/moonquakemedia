@@ -29,6 +29,7 @@ permalink: /substansive/version/index.html
 <article id="v{{ release.version }}">
 <p class="tag">{{ release.date }}</p>
 <h3>Substansive {{ release.version }}</h3>
+{% if release.version == "1.0.1" %}<p>Updated the About sheet with a link to buy a licence and fixed the missing package name in the Mac installer.</p>{% endif %}
 {% if release.version == "1.0.0" %}<p>Initial release.</p>{% endif %}
 {% for file in [release.mac, release.windows] %}
 {% if file %}
