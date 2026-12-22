@@ -19,7 +19,7 @@ permalink: /substansive/version/index.html
 <p class="desc">Latest release · {{ substansiveReleases.latest.version }}</p>
 <div class="installers">
 {% for file in substansiveReleases.downloads %}
-<a class="primary" href="{{ file.downloadUrl }}">Download for {{ file.platform }} <span>{{ file.version }} · {{ file.size }}</span></a>
+<a class="primary" href="{{ file.downloadUrl }}">{% if file.isTrial %}{{ file.platform }} trial{% else %}Download for {{ file.platform }}{% endif %} <span>{{ file.version }} · {{ file.size }}</span></a>
 {% endfor %}
 {% include "substansive-purchase.njk" %}
 </div>
@@ -29,6 +29,7 @@ permalink: /substansive/version/index.html
 <article id="v{{ release.version }}">
 <p class="tag">{{ release.date }}</p>
 <h3>Substansive {{ release.version }}</h3>
+{% if release.version == "1.0.2" %}<p>Substansive is now free forever for personal and commercial use. All features work offline, even if your previous trial expired. A one-time welcome replaces the trial screen. You can support development with an optional $39 licence. Existing licences are recognized automatically.</p>{% endif %}
 {% if release.version == "1.0.1" %}<p>Updated the About sheet with a link to buy a licence and fixed the missing package name in the Mac installer.</p>{% endif %}
 {% if release.version == "1.0.0" %}<p>Initial release.</p>{% endif %}
 {% for file in [release.mac, release.windows] %}

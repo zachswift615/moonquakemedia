@@ -26,9 +26,12 @@ module.exports = async function substansiveReleases() {
         const name = asset.name;
         // GitHub's latest tag can belong to the other platform. Keep historical
         // links fixed even when the main download uses a rolling URL.
-        const rolling = r.tag_name === latest.tag_name && name === stableName;
+        // A trial download must keep pointing to its labelled version while
+        // the other platform moves to the free release.
+        const isTrial = ['1.0.0', '1.0.1'].includes(version);
+        const rolling = !isTrial && r.tag_name === latest.tag_name && name === stableName;
         return {
-          platform, version, name, url: base + name,
+          platform, version, name, isTrial, url: base + name,
           downloadUrl: rolling ? web + '/latest/download/' + name : base + name,
           checksumUrl: uploaded(name + '.sha256') ? base + name + '.sha256' : null,
           size: (asset.size / 1e6).toFixed(1) + ' MB',

@@ -6,7 +6,7 @@ slug: substansive
 appName: Substansive
 appStoreId: false
 backUrl: /substansive/
-lastUpdated: December 19, 2026
+lastUpdated: December 22, 2026
 summary: "The synth makes sound and verifies your licence locally. Buying or recovering a licence, reading the online manual or contacting support uses online services."
 ---
 
@@ -14,7 +14,7 @@ summary: "The synth makes sound and verifies your licence locally. Buying or rec
 
 The standalone app and plug-in use audio and MIDI to play your sound. They do not send your performances, presets or projects to Moonquake Media for activation. Your DAW, operating system and backup services have their own settings for storing and syncing files.
 
-Your settings, user presets, favourites and recent sounds are stored locally. Your DAW can store instrument settings and controller assignments in a project. Starting the 14-day trial records timing information in local storage and Windows Credential Manager or macOS Keychain. Trial records can survive reinstallation. When you unlock the synth, it saves a signed licence locally so it can verify it offline.
+Your settings, user presets, favourites and recent sounds are stored locally. Your DAW can store instrument settings and controller assignments in a project. The app and plug-ins share a local setting that remembers whether the welcome screen has appeared. The free version does not read or write trial timing records. Older versions may have left those records on your computer. When you activate a supporter licence, the instrument saves it locally for offline verification.
 
 ## Purchases and licence recovery
 

@@ -7,15 +7,15 @@ slug: substansive
 appName: Substansive
 appStoreId: false
 backUrl: /substansive/
-lastUpdated: December 19, 2026
-summary: "A one-time purchase gives you a perpetual licence to use the purchased version of Substansive. You can release music made with it. Keep your licence and recovery key private."
+lastUpdated: December 22, 2026
+summary: "Substansive is free forever for personal and commercial music production. A supporter licence is optional."
 ---
 
 ## Using the instrument
 
-These terms cover the standalone instrument, plug-ins and factory sounds provided by Moonquake Media. You can evaluate Substansive for 14 days by choosing Start 14-day trial. The standalone and plug-in share the trial on your computer.
+These terms cover the standalone instrument, plug-ins and factory sounds provided by Moonquake Media. Moonquake Media grants you a non-exclusive, perpetual right to install and use the free version of Substansive for your own music and audio production. No purchase, registration or activation is required. You can use its sounds in personal and commercial recordings, compositions and performances. You keep your rights in your own work.
 
-When you buy a licence, Moonquake Media grants you a non-exclusive, perpetual right to install and use the purchased version of the instrument for your own music and audio production. You can use its sounds in personal and commercial recordings, compositions and performances. You keep your rights in your own work.
+A one-time US$39 supporter licence helps fund development and identifies you as a supporter in the instrument. It does not change which features you can use. Existing paid licences remain valid.
 
 This licence does not give you ownership of our software, artwork or factory library. Do not share your activation file or recovery key, distribute the software to others or resell the factory library as a standalone collection. These terms do not limit rights granted under applicable open-source licences or mandatory law.
 

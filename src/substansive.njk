@@ -6,7 +6,7 @@ permalink: /substansive/
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Substansive | Moonquake Media</title>
-<meta name="description" content="Hear Dark Ana, explore the eight-voice synthesizer and download Substansive.">
+<meta name="description" content="Download Substansive, a free eight-voice synthesizer for personal and commercial use. All features are included forever.">
 <meta name="theme-color" content="#111113">
 <link rel="canonical" href="https://moonquakemedia.com/substansive/">
 <meta property="og:title" content="Substansive | Moonquake Media">
@@ -27,11 +27,11 @@ permalink: /substansive/
 <div class="intro-text">
 <div class="installers">
 {% for file in substansiveReleases.downloads %}
-<a class="primary" href="{{ file.downloadUrl }}">Download for {{ file.platform }} <span>{{ file.version }} ↓</span></a>
+<a class="primary" href="{{ file.downloadUrl }}">{% if file.isTrial %}{{ file.platform }} trial{% else %}Download for {{ file.platform }}{% endif %} <span>{{ file.version }} ↓</span></a>
 {% endfor %}
 {% include "substansive-purchase.njk" %}
 </div>
-<div class="release-meta"><span>14-day free trial</span><a href="version/">All versions ↗</a></div>
+<div class="release-meta"><span>Free forever from v1.0.2</span><a href="version/">All versions ↗</a></div>
 <a class="listen-link" href="#listen">▶ Listen to Dark Ana</a></div>
 </section>
 <figure class="film wrap" aria-label="Substansive in the studio">
@@ -68,6 +68,7 @@ permalink: /substansive/
 </div></section></div>
 <section id="support" class="wrap pair">
 <div><p class="tag"><b>03</b> Studio guide</p><h2>Get playing.</h2><p class="desc">Explore 75 factory sounds. Start with the oscillators, then try layering voices and building a pattern in the sequencer.</p>
+<p class="desc">Starting with v1.0.2, Substansive is free forever for personal and commercial use. If you enjoy it, an optional one-time $39 supporter licence helps fund development. Everyone gets the same features.</p>
 <div class="installers">
 <a class="primary" href="manual/">Read the manual ↗</a>
 {% include "substansive-purchase.njk" %}
