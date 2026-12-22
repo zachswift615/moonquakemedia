@@ -28,7 +28,7 @@ function update(){
 function reflect(){
  const isPaused=song.paused;
  toggle.textContent=isPaused?'▶':'Ⅱ';
- toggle.setAttribute('aria-label',isPaused?'Play Dark Ana':'Pause Dark Ana');
+ toggle.setAttribute('aria-label',isPaused?'Play demo track':'Pause demo track');
 }
 function play(){
  $('note').textContent='';
