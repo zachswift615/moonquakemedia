@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const song=$('audio'),toggle=$('play'),seek=document.querySelector('.scrub input');
 const peaks=JSON.parse(song.dataset.peaks);
 const wave=document.querySelector('canvas'), ink=wave.getContext('2d');
-const video=document.querySelector('.panel'),hero=document.querySelector('.film video');
+const hero=document.querySelector('.film video');
 let duration=Number(song.dataset.duration);
 function time(n){return Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')}
 function draw(){
@@ -32,23 +32,26 @@ function reflect(){
 }
 function play(){
  $('note').textContent='';
- video.pause();
  song.play().catch(e=>{if(e.name!=='AbortError')$('note').textContent='Playback unavailable. Try reloading the page.'});
 }
 toggle.onclick=()=>song.paused?play():song.pause();
 song.onloadedmetadata=()=>{duration=song.duration;update()};
 song.onplay=song.onpause=reflect;song.ontimeupdate=update;
 seek.oninput=()=>{song.currentTime=seek.value*duration/1000;update()};
-video.onplay=()=>song.pause();
 new ResizeObserver(draw).observe(wave);
 update();reflect();
-if(hero){
- const button=$('motion');
- const set=()=>{
-  button.classList.toggle('playing',!hero.paused);
-  button.setAttribute('aria-label',hero.paused?'Play instrument video':'Pause instrument video');
+// Keep the silent panel independent of the demo track.
+if(hero && 'IntersectionObserver' in window){
+ const motion=matchMedia('(prefers-reduced-motion: reduce)');
+ let inView=false;
+ const sync=()=>{
+  if(!inView || motion.matches || document.hidden)hero.pause();
+  else hero.play().catch(()=>{}); // Keep the poster if autoplay is unavailable.
  };
- hero.onplay=hero.onpause=set;
- button.onclick=()=>hero.paused?hero.play().catch(set):hero.pause();
- set();
+ new IntersectionObserver(([entry])=>{
+  inView=entry.intersectionRatio>=0.25;
+  sync();
+ },{threshold:0.25}).observe(hero);
+ motion.addEventListener('change',sync);
+ document.addEventListener('visibilitychange',sync);
 }
