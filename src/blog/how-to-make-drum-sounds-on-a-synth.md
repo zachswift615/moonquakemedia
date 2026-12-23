@@ -24,7 +24,7 @@ I am using [Substansive](/substansive/), the free synth I build, and these drums
 
 ## The kick: let the filter do the work
 
-Load **E12 Thumper Kick** and look at the mixer. Every oscillator is off. So is the noise.
+Load **E12 Thumper Kick** and look at the mixer. Every oscillator is off. So is the noise channel.
 
 The sound is the *filter*. Turn the resonance on a ladder filter all the way up and it starts to ring by itself, as a clean sine wave at the cutoff frequency. That is called self-oscillation, and it makes a great kick, because now the cutoff knob is a pitch knob.
 
@@ -50,22 +50,39 @@ The knock of a kick is the pitch falling. Send the filter envelope to the cutoff
 
 {% clip "/audio/blog/how-to-make-drum-sounds-on-a-synth/kick-2-sweep.mp3", "Step 2: the same tone with the pitch drop" %}
 
-Measured from that recording, the kick starts at 166 Hz, is down to 89 Hz six milliseconds later, and settles at 44 Hz within 40 milliseconds.
+Measured from that recording, the kick starts at 143 Hz, is down to 71 Hz seven milliseconds later, and settles at 39 Hz, right where the cutoff is set, within 45 milliseconds.
 
-<figure style="margin:2em 0;"><svg viewBox="0 0 672 330" role="img" aria-label="Line chart of the kick's pitch over its first 100 milliseconds. It falls from 166 hertz to 89 hertz at 6 milliseconds, 52 hertz at 17 milliseconds and stays at 44 hertz from 37 milliseconds on. Without the envelope it stays near 44 hertz." style="width:100%;height:auto;display:block;font-family:'Geist Mono',ui-monospace,monospace;"><g stroke="#2A2C33" stroke-width="1"><path d="M60 270H650M60 212.5H650M60 155H650M60 97.5H650M60 40H650"/></g><g fill="#8D9099" font-size="12"><text x="50" y="274" text-anchor="end">0</text><text x="50" y="216" text-anchor="end">40</text><text x="50" y="159" text-anchor="end">80</text><text x="50" y="101" text-anchor="end">120</text><text x="50" y="44" text-anchor="end">160</text><text x="60" y="292" text-anchor="middle">0</text><text x="207" y="292" text-anchor="middle">25</text><text x="355" y="292" text-anchor="middle">50</text><text x="502" y="292" text-anchor="middle">75</text><text x="650" y="292" text-anchor="middle">100</text><text x="355" y="318" text-anchor="middle">milliseconds after the hit</text><text x="50" y="16" text-anchor="end">Hz</text></g><path d="M60 207H650" stroke="#8D9099" stroke-width="2" stroke-dasharray="5 5" fill="none"/><path d="M60 31L95 142L161 195L276 207L409 207L543 205L650 207" stroke="#FF794A" stroke-width="3" fill="none" stroke-linejoin="round"/><g fill="#FF794A"><circle cx="60" cy="31" r="4.5"/><circle cx="95" cy="142" r="4.5"/><circle cx="161" cy="195" r="4.5"/><circle cx="276" cy="207" r="4.5"/></g><g fill="#F2F0EA" font-size="13"><text x="74" y="36">166 Hz</text><text x="107" y="140">89 Hz</text><text x="168" y="186">52 Hz</text><text x="276" y="195" text-anchor="middle">44 Hz</text></g><text x="640" y="228" text-anchor="end" fill="#8D9099" font-size="12">dashed: no envelope</text></svg><figcaption style="text-align:center;">The kick's pitch, measured from the step 2 clip.</figcaption></figure>
+<figure style="margin:2em 0;"><svg viewBox="0 0 672 330" role="img" aria-label="Line chart of the kick's pitch over its first 100 milliseconds. It falls from 143 hertz to 71 hertz at 7 milliseconds, 44 hertz at 21 milliseconds and stays at 39 hertz from 44 milliseconds on. Without the envelope it stays at 39 hertz." style="width:100%;height:auto;display:block;font-family:'Geist Mono',ui-monospace,monospace;"><g stroke="#2A2C33" stroke-width="1"><path d="M60 270H650M60 212.5H650M60 155H650M60 97.5H650M60 40H650"/></g><g fill="#8D9099" font-size="12"><text x="50" y="274" text-anchor="end">0</text><text x="50" y="216" text-anchor="end">40</text><text x="50" y="159" text-anchor="end">80</text><text x="50" y="101" text-anchor="end">120</text><text x="50" y="44" text-anchor="end">160</text><text x="60" y="292" text-anchor="middle">0</text><text x="207" y="292" text-anchor="middle">25</text><text x="355" y="292" text-anchor="middle">50</text><text x="502" y="292" text-anchor="middle">75</text><text x="650" y="292" text-anchor="middle">100</text><text x="355" y="318" text-anchor="middle">milliseconds after the hit</text><text x="50" y="16" text-anchor="end">Hz</text></g><path d="M60 214H650" stroke="#8D9099" stroke-width="2" stroke-dasharray="5 5" fill="none"/><path d="M60 64L101 168L184 207L318 214L650 214" stroke="#FF794A" stroke-width="3" fill="none" stroke-linejoin="round"/><g fill="#FF794A"><circle cx="60" cy="64" r="4.5"/><circle cx="101" cy="168" r="4.5"/><circle cx="184" cy="207" r="4.5"/><circle cx="318" cy="214" r="4.5"/></g><g fill="#F2F0EA" font-size="13"><text x="74" y="69">143 Hz</text><text x="113" y="167">71 Hz</text><text x="190" y="197">44 Hz</text><text x="318" y="203" text-anchor="middle">39 Hz</text></g><text x="640" y="234" text-anchor="end" fill="#8D9099" font-size="12">dashed: no envelope</text></svg><figcaption style="text-align:center;">The kick's pitch, measured from the step 2 clip.</figcaption></figure>
 
-Those 40 milliseconds are the whole character of the drum. A longer decay gives you the "pew" of an old electronic tom. A shorter one gives you a click. Higher EG Amt hits harder.
+That short drop is the whole character of the drum. A longer decay gives you the "pew" of an old electronic tom. A shorter one gives you a click. Higher EG Amt hits harder.
 
 ### Step 3: add weight
 
 7. Bring MultiDrive up to about **4.6**.
 8. Turn on **FDBK** in the mixer at about **2.5**, which feeds the output back in for a rougher edge.
 
-{% clip "/audio/blog/how-to-make-drum-sounds-on-a-synth/kick-3-full.mp3", "Step 3: the finished kick" %}
+{% clip "/audio/blog/how-to-make-drum-sounds-on-a-synth/kick-3-weight.mp3", "Step 3: with drive and feedback" %}
 
-Drive adds overtones above that 44 Hz tone, and small speakers can play those. If your kick vanishes on a laptop, add drive before you add volume.
+This one is heavier, but it is still a very clean, electronic kick. It has no top end at all.
 
-Two effects run through all three clips: an EQ that cuts some low mids, and a compressor. There is also a reverb in the third slot, switched off, if you want a room around it.
+### Step 4: shake the filter with noise
+
+This is what makes Thumper Kick sound like a drum in a room and not a test tone.
+
+9. On MOD 1, open **Controllers** and set **PGM Source** to **Noise LFO**.
+10. Bring MOD 1's **Filter Amt** up a little, to about **+0.6**. Leave Pitch Amt and Mod Amt at 0.
+
+{% blogshot "/images/blog/how-to-make-drum-sounds-on-a-synth/kick-mod1.webp", "Close-up of Thumper Kick's MOD 1 section: the source is set to EG/programmable, Filter Amt sits just above zero, and Pitch Amt and Mod Amt are at zero", "MOD 1 with Noise LFO as its programmed source. Filter Amt is only just off center." %}
+
+{% clip "/audio/blog/how-to-make-drum-sounds-on-a-synth/kick-4-full.mp3", "Step 4: the finished kick, with noise moving the cutoff" %}
+
+Play steps 3 and 4 back to back. Now there is a snap at the front and a papery rattle riding on the tone, a lot like the snare wires buzzing in sympathy when a drummer hits the kick across the kit.
+
+The noise channel in the mixer is still off. You are not hearing noise laid on top of a kick. You are hearing the filter being shaken at random while it rings, so the rattle belongs to the drum: it starts with the hit, follows its level and dies away with it. In the recording, the range from 1 to 5 kHz comes up by about 47 dB.
+
+A little goes a long way. Push Filter Amt further and the pitch starts to break up.
+
+Two effects run through all four clips: an EQ that cuts some low mids, and a compressor. There is also a reverb in the third slot, switched off, if you want a room around it.
 
 ## The snare: two sounds at once
 
@@ -73,7 +90,7 @@ Load **E13 Smack Snare**. A real snare is a drum head and a set of wires, so bui
 
 {% blogshot "/images/blog/how-to-make-drum-sounds-on-a-synth/snare-sources.webp", "Close-up of Smack Snare's oscillators, mixer and filter: Osc 1 at 16 feet on a triangle wave, Osc 1 and Noise lit in the mixer, cutoff near 1.7 kHz and the 6 dB slope lit", "One triangle, a little noise, and a gentle filter slope." %}
 
-**The drum.** Oscillator 1 plays a **triangle** at **16'**, with its mixer level around **4.5**. Play C4 and it sounds an octave down, near 131 Hz. The kick used the filter to drop its pitch. Here the filter is shaping the noise, so MOD 2 does it. The source is **F.EG**, with Pitch Amt at **+3.8 st**, so each hit starts almost four semitones sharp and relaxes.
+**The drum.** Oscillator 1 plays a **triangle** at **16'**, with its mixer level around **4.5**. Play C4 and it sounds an octave down, near 131 Hz. The kick used the filter to drop its pitch. Here the filter is shaping the noise, so MOD 2 does it. The source is **F.EG**, with Pitch Amt at **+3.8 st**, so each hit starts almost four semitones sharp and relaxes. MOD 1 is the kick's Noise LFO trick again, a touch lower at **+0.5**.
 
 {% clip "/audio/blog/how-to-make-drum-sounds-on-a-synth/snare-1-body.mp3", "The drum: a triangle with a small pitch drop" %}
 
@@ -151,6 +168,10 @@ A sine, or the closest thing you have. A self-oscillating filter makes a nearly 
 ### Why does my synth kick sound weak?
 
 Usually it is the pitch envelope. If the pitch does not fall fast enough, there is no knock. Try a filter or pitch decay between 30 and 60 ms, then add a little drive so the overtones reach small speakers.
+
+### How do I make a synth kick sound more acoustic?
+
+Modulate the filter cutoff with noise, by a very small amount. A clean sine kick has nothing above its low tone. Shaking the cutoff at random adds snap and a rattle like sympathetic snare wires, and it fades with the drum because it is part of the same sound.
 
 ### How do I make an open hi-hat on a synth?
 
