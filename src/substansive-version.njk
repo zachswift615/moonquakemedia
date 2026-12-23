@@ -29,6 +29,12 @@ permalink: /substansive/version/index.html
 <article id="v{{ release.version }}">
 <p class="tag">{{ release.date }}</p>
 <h3>Substansive {{ release.version }}</h3>
+{% if release.version == "1.1.0" %}
+<p><strong>Before updating:</strong> Saved sounds can play differently. Square, Saw and Ramp now sweep in one direction from the knob setting. Positive EG Time modulation lengthens envelopes and negative modulation shortens them. Noise, gain and feedback can reach higher levels. Bounce any parts you want to preserve exactly.</p>
+<p>Teal markers and the EQ curve follow modulation while you edit the base settings. Drag effects to reorder them without losing assignments. Reset an effect in place or remove it to clear its settings.</p>
+<p>Each bus can stretch envelope times up to 16× and change the other LFO’s rate. Ctrl 4 now follows either envelope or LFO. Filter EG Amount and all 46 FX destinations per slot can travel the full knob range.</p>
+<p>Six new sounds bring the factory bank to 81. Search <strong>substansive-drums</strong> for Thumper Kick, Smack Snare, Pedal Hats, Glass Relay, Orbit Keys and Tripwire Bass.</p>
+{% endif %}
 {% if release.version == "1.0.2" %}<p>Substansive is now free forever for personal and commercial use. All features work offline, even if your previous trial expired. A one-time welcome replaces the trial screen. You can support development with an optional $39 licence. Existing licences are recognized automatically.</p>{% endif %}
 {% if release.version == "1.0.1" %}<p>Updated the About sheet with a link to buy a licence and fixed the missing package name in the Mac installer.</p>{% endif %}
 {% if release.version == "1.0.0" %}<p>Initial release.</p>{% endif %}

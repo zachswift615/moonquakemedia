@@ -124,7 +124,7 @@
 <figure><a href="assets/mixer.jpg"><img src="assets/mixer.jpg" alt="The mixer has individual source switches. Feedback is on the bottom row and MultiDrive is to its right."></a><figcaption><b>Fig. 09</b> The mixer has individual source switches. Feedback is on the bottom row and MultiDrive is to its right.</figcaption></figure>
 <h2>Build the mix</h2>
 <p>Start with Osc 1 alone. Enable Osc 2 and bring its level up until the two pitches balance. <strong>Sub 1</strong> follows Osc 1 an octave down. Add it for body, especially if the main wave is narrow or the filter is nearly closed.</p>
-<p><strong>Noise</strong> adds a textured layer independent of note pitch. For a drum attack, use a short filter envelope with a small noise level. Switch Noise off and on to check what it contributes.</p>
+<p><strong>Noise</strong> adds a textured layer independent of note pitch. For a drum attack, use a short filter envelope with a small noise level. To bring noise in with the wheel, switch Noise on and turn its level to zero. Select <strong>Constant On</strong> and <strong>Noise</strong> on MOD 1, set Mod Wheel depth to <strong>+100%</strong> and start with a small positive Mod Amt. A full sweep can reach maximum level.</p>
 <h2>Add feedback gradually</h2>
 <p><strong>FDBK</strong> feeds part of the instrument’s output back into the signal path. Start with its level at zero and keep monitoring low. Increase the level in small steps while playing. If a tone rings on or builds sharply, reduce feedback and resonance. Use the channel switch to compare.</p>
 </div><footer class="folio"><span>Substansive &nbsp; / &nbsp; <span class="edition win">Windows</span><span class="edition mac">Mac</span></span><span>Moonquake Media &nbsp; · &nbsp; 11</span></footer></section><section class="page tall" id="filter"><div class="running"><span>10 &nbsp; / &nbsp; Design</span><span><span class="edition win">Windows</span><span class="edition mac">Mac</span></span></div><h1><a href="#filter" class="permalink">Shape the spectrum</a></h1><div class="copy"><p>Cutoff sets the brightness. Resonance emphasizes frequencies near the cutoff. The envelope and keyboard tracking can move that point while you play.</p>
@@ -162,7 +162,8 @@
 <p>Start from Init. Select Triangle on MOD 2, turn Sync off and set Rate to <strong>5 Hz</strong>. Set Pitch Amt to <strong>0.15 st</strong>. Hold a note. The pitch should rise and fall smoothly. Return Pitch Amt to zero and raise Filter Amt to hear the same motion as a change in tone. Lower Cutoff if necessary.</p>
 <h2>Select the shape</h2>
 <p><strong>Square</strong> jumps between two levels. <strong>Saw</strong> rises and resets, while <strong>Ramp</strong> falls and resets. <strong>S&amp;H</strong> holds a random value until the next cycle. <strong>F.EG</strong> uses the filter envelope or a source selected in Advanced.</p>
-<p>A negative amount inverts the movement. The <strong>OSC</strong> button targets Osc 1, Osc 2 or both for pitch. The separate <strong>Mod Amt</strong> knob follows DEST. A source can be active with no audible result if its amount is zero or the target is silent.</p>
+<p>For <strong>Square</strong>, <strong>Saw</strong> and <strong>Ramp</strong>, positive amounts move up from the knob setting and negative amounts move down. <strong>Triangle</strong> and <strong>S&amp;H</strong> move on both sides of the setting. Negative amounts invert their movement. This also applies when you reopen older projects.</p>
+<p>The <strong>OSC</strong> button targets Osc 1, Osc 2 or both for pitch. The separate <strong>Mod Amt</strong> knob follows DEST. Teal dots track modulation. Knobs and MIDI change the base setting. Beside a switch, a solid teal dot means modulation turned it on and a hollow dot means off.</p>
 </div><footer class="folio"><span>Substansive &nbsp; / &nbsp; <span class="edition win">Windows</span><span class="edition mac">Mac</span></span><span>Moonquake Media &nbsp; · &nbsp; 15</span></footer></section><section class="page" id="phase"><div class="running"><span>14 &nbsp; / &nbsp; Movement</span><span><span class="edition win">Windows</span><span class="edition mac">Mac</span></span></div><h1><a href="#phase" class="permalink">Offset the LFOs in a chord</a></h1><div class="copy"><p>Open <strong>Advanced → MOD 1</strong> or <strong>MOD 2</strong>. Each bus has its own <strong>LFO Mode</strong> and <strong>Phase Spread</strong>. Choose whether notes move together or start at different points in the cycle.</p>
 <figure><a href="assets/VoiceMod.jpg"><img src="assets/VoiceMod.jpg" alt="Per Voice and Phase Spread sit at the right of the MOD page. The physical KB Reset switch belongs to the same bus."></a><figcaption><b>Fig. 14</b> Per Voice and Phase Spread sit at the right of the MOD page. The physical KB Reset switch belongs to the same bus.</figcaption></figure>
 <h2>Hear a chord open one note at a time</h2>
@@ -188,7 +189,7 @@
 <h2>Dial in the interval</h2>
 <p>With Square selected, scroll Pitch Amt for semitones. Shift-drag or Shift-scroll for cents. MIDI Learn also selects whole semitones for this waveform. A wheel or velocity depth can scale the interval, so check the controller settings if it sounds flat.</p>
 <blockquote>
-<p>Earlier projects can retain the original square pitch response, with both notes moving around the root. Start a new instance for the fixed-root behaviour.</p>
+<p>Square always returns to the played pitch. Older projects may still use continuous MIDI Learn values between semitones.</p>
 </blockquote>
 </div><footer class="folio"><span>Substansive &nbsp; / &nbsp; <span class="edition win">Windows</span><span class="edition mac">Mac</span></span><span>Moonquake Media &nbsp; · &nbsp; 17</span></footer></section><section class="page" id="timing"><div class="running"><span>16 &nbsp; / &nbsp; Movement</span><span><span class="edition win">Windows</span><span class="edition mac">Mac</span></span></div><h1><a href="#timing" class="permalink">Keep two LFOs in time</a></h1><div class="copy"><p>A synced Rate knob selects a musical division. Two buses at different divisions share a beat reference. The faster one can complete several cycles inside the slower one.</p>
 <figure><a href="assets/studio.jpg"><img src="assets/studio.jpg" alt="E01 Fake Delay uses two synced modulators. Hold a note to hear its descending volume and octave alternation."></a><figcaption><b>Fig. 16</b> E01 Fake Delay uses two synced modulators. Hold a note to hear its descending volume and octave alternation.</figcaption></figure>
@@ -208,8 +209,9 @@
 <h2>Choose from the panel</h2>
 <p>Right-click <strong>DEST</strong>, select <strong>Choose destination</strong> and click an amber-ringed knob. For the full list, open the bus in <strong>Advanced</strong> and click <strong>PGM Dest</strong>. Search for <strong>Filter Decay</strong> and press Enter. Try it on a short pluck with low filter sustain. Raise Mod Amt to hear the bright part of each note last longer as the source rises.</p>
 <h2>Choose a destination that fits the sound</h2>
-<p>Enable a mixer channel before modulating its level. To switch the channel itself, choose its <strong>On</strong> destination and set a nonzero level. A positive offset of half the range switches it on, and a negative offset of the same size switches it off. <strong>KB Reset</strong> takes effect at the next fresh attack.</p>
-<p><strong>LFO Range</strong> affects free rates. <strong>LFO Division</strong> affects synced rates. Start with a small Mod Amt when changing another bus’s pitch depth.</p>
+<p>Enable a mixer channel before modulating its level. Its <strong>On</strong> destination switches on at +50% and off at −50%. <strong>KB Reset</strong> applies at the next attack.</p>
+<p><strong>LFO Rate</strong> moves the other bus’s rate. Try MOD 1 with Constant On, select LFO Rate and raise Mod Amt slowly. With Sync on for MOD 2, you’ll step through clock divisions. Both buses can control each other.</p>
+<p><strong>Filter EG Amt</strong> can sweep from full negative to full positive. Use small amounts for fine changes.</p>
 <blockquote>
 <p>Press Esc to cancel assignment. A normal left-click on DEST cycles through destinations. Returning to EG TIME / PGM recalls your programmed choice.</p>
 </blockquote>
@@ -217,7 +219,7 @@
 <figure><a href="assets/RouteMod2.jpg"><img src="assets/RouteMod2.jpg" alt="The MOD 2 tab shows the programmed source and destination above the controller depths."></a><figcaption><b>Fig. 18</b> The MOD 2 tab shows the programmed source and destination above the controller depths.</figcaption></figure>
 <h2>Bring in vibrato with the wheel</h2>
 <p>Set MOD 1 to Triangle, <strong>5 Hz</strong>, with Pitch Amt at <strong>0.25 st</strong>. Press <strong>Controllers</strong> in MOD 1. Set the Mod Wheel depth to <strong>+100%</strong> and centre the other depths. Play a note and raise the wheel. At centre, a depth fader removes that controller’s influence. A negative depth reverses its direction.</p>
-<p><strong>Velocity</strong> follows the initial strike and <strong>Aftertouch</strong> follows pressure. Set Ctrl 4 Source to Breath, Filter EG, Amp EG, LFO 1 or LFO 2. Use its depth fader to blend in the response.</p>
+<p><strong>Velocity</strong> follows the strike and <strong>Aftertouch</strong> follows pressure. <strong>Ctrl 4</strong> can use Breath (CC2), Filter EG, Amp EG, LFO 1 or LFO 2. Centre the other faders and set Ctrl 4 to +100% to follow that signal alone. Use −100% to reverse it. A bipolar LFO crosses half depth at its midpoint.</p>
 <h2>Program a different source</h2>
 <p>Click <strong>PGM Source</strong> in the MOD tab. Type part of a name and press Enter to choose the first match. The Source selector moves to F.EG / PGM. Use <strong>PGM Dest</strong> to search for a target.</p>
 <table>
@@ -258,26 +260,30 @@
 </tr>
 </tbody>
 </table>
+<p>Choose <strong>Constant On</strong> and <strong>EG Time</strong>. Set Mod Wheel depth to <strong>+100%</strong> and turn Mod Amt fully up. Attack, decay and release on both envelopes stretch to 2× at half wheel, 4× at three-quarters and 16× at full wheel. Negative amounts shorten them by the same factors.</p>
 <p><strong>Step Mod</strong> reads the grid’s Modulation row. The row never moves the mod wheel. The Mod Wheel depth fader sets how much control the wheel has over the bus. Try both in <strong>Perform with the grid</strong>.</p>
-</div><footer class="folio"><span>Substansive &nbsp; / &nbsp; <span class="edition win">Windows</span><span class="edition mac">Mac</span></span><span>Moonquake Media &nbsp; · &nbsp; 20</span></footer></section><section class="page" id="rack"><div class="running"><span>19 &nbsp; / &nbsp; Effects</span><span><span class="edition win">Windows</span><span class="edition mac">Mac</span></span></div><h1><a href="#rack" class="permalink">Build an effects chain</a></h1><div class="copy"><p>Click <strong>FX</strong> beside <strong>Sequencer</strong>. The four slots replace the keyboard, leaving the synth controls in reach. Reopen Sequencer to edit the pattern while the effects keep playing.</p>
+</div><footer class="folio"><span>Substansive &nbsp; / &nbsp; <span class="edition win">Windows</span><span class="edition mac">Mac</span></span><span>Moonquake Media &nbsp; · &nbsp; 20</span></footer></section><section class="page" id="rack"><div class="running"><span>19 &nbsp; / &nbsp; Effects</span><span><span class="edition win">Windows</span><span class="edition mac">Mac</span></span></div><h1><a href="#rack" class="permalink">Build an effects chain</a></h1><div class="copy"><p>Click <strong>FX</strong> beside <strong>Sequencer</strong> to show four slots in place of the keyboard. Effects keep playing when you reopen Sequencer.</p>
 <figure><a href="assets/rack.jpg"><img src="assets/rack.jpg" alt="Transparent Overdrive feeds Chorus, Delay and Reverb. The amber outline identifies the effect being edited."></a><figcaption><b>Fig. 19</b> Transparent Overdrive feeds Chorus, Delay and Reverb. The amber outline identifies the effect being edited.</figcaption></figure>
 <h2>Add, edit and bypass</h2>
 <ol>
-<li>Click an empty slot and choose an effect. The signal passes through the slots from left to right, after the amp and before Output Trim, Volume and Mute. You can use the same effect more than once.</li>
+<li>Click an empty slot and choose an effect. Audio flows left to right, after the amp and before Output Trim, Volume and Mute. You can repeat effects.</li>
 <li>Click a name to edit that effect. Drag a value vertically or scroll. Hold <strong>Shift</strong> for a fine drag. Double-click a continuous control to reset it. Right-click to enter a value or choose <strong>MIDI Learn</strong>.</li>
-<li>Click the slot’s power symbol to bypass it. Bypass fades the effect out and clears its tail. Use the arrow beside its name to replace or remove it. <strong>Hide FX</strong> closes the panel without changing the sound.</li>
+<li>Click the power symbol to bypass the effect and clear its tail. <strong>Hide FX</strong> closes the panel without changing the sound.</li>
 </ol>
+<h2>Reorder or reset an effect</h2>
+<p>Drag a name or dotted grip onto another header. Release to hear the new order or drop outside the row to cancel. Slot numbers move with the effects, keeping automation, MIDI and modulation connected.</p>
+<p>Click the arrow beside the name. <strong>Reset Effect</strong> restores the controls in place. <strong>Remove Effect</strong> clears the slot and resets that effect, so adding it again starts at the defaults. Choose another effect directly to switch without resetting.</p>
 <h2>Try Transparent Overdrive</h2>
-<p>Start with one slot. Raise Gain slowly and compare the Light, Medium and Full clip settings. Try Bass voice on a low riff. Adjust Bass and Treble, then match the Wet level to the bypassed sound. Dry blends in the original signal. The synth’s MultiDrive still acts at the filter.</p>
+<p>Raise Gain slowly and compare Light, Medium and Full. Try Bass voice on a low riff. Match Wet to the bypassed level. Use Dry to blend in the original signal.</p>
 <h2>Move a control</h2>
-<p>Right-click a continuous control to assign MOD 1 or MOD 2. Raise that bus’s Mod Amt. Teal values show assignments. In the destination chooser, select the matching FX slot for a MOD bus or the sequencer’s <strong>Mod To</strong>.</p>
+<p>Right-click a control to assign MOD 1 or MOD 2, or choose its FX slot in <strong>Mod To</strong>. Start with a small amount, especially for gain and feedback. Full depth can sweep the whole knob. Teal dots track modulation while you drag the base value.</p>
 <blockquote>
-<p>Save the preset to keep the four slots, bypass states and settings for previously selected effects. Automation follows the slot and effect type. A Delay automation lane resumes when you restore Delay to its slot.</p>
+<p>Saving a preset keeps the slot order, bypass states and settings. Existing automation can still change a reset control.</p>
 </blockquote>
 </div><footer class="folio"><span>Substansive &nbsp; / &nbsp; <span class="edition win">Windows</span><span class="edition mac">Mac</span></span><span>Moonquake Media &nbsp; · &nbsp; 21</span></footer></section><section class="page" id="tone"><div class="running"><span>20 &nbsp; / &nbsp; Effects</span><span><span class="edition win">Windows</span><span class="edition mac">Mac</span></span></div><h1><a href="#tone" class="permalink">Shape tone and dynamics</a></h1><div class="copy"><p>Use Parametric EQ to change the balance of frequencies. A compressor after the EQ responds to the sound you have shaped.</p>
 <figure><a href="assets/tone.jpg"><img src="assets/tone.jpg" alt="The EQ curve sits over the live spectrum. The compressor shows its transfer curve and a history of gain reduction."></a><figcaption><b>Fig. 20</b> The EQ curve sits over the live spectrum. The compressor shows its transfer curve and a history of gain reduction.</figcaption></figure>
 <h2>Find a frequency</h2>
-<p>Enable a mid band. Drag its point right to raise the frequency and up to boost it. Sweep slowly until you hear the sound you want to change, then pull the point down to cut. Scroll over the point to adjust <strong>Q</strong>. A higher Q affects a narrower range.</p>
+<p>Enable a mid band. Drag its numbered point right to raise the frequency and up to boost it. The curve follows modulation while the point stays at the base setting. Sweep slowly until you hear the sound you want to change, then pull the point down to cut. Scroll over the point to adjust <strong>Q</strong>. A higher Q affects a narrower range.</p>
 <p><strong>HP</strong> removes lows and <strong>LP</strong> removes highs. The Low and High bands can act as broad shelves or as peaks. Use a band’s own switch to hear its contribution.</p>
 <h2>Keep the attack</h2>
 <p>Start with <strong>Ratio</strong> near 3:1. Lower <strong>Threshold</strong> until loud notes show a few decibels of reduction. A higher ratio applies more reduction above the threshold. A wider <strong>Knee</strong> eases into compression.</p>
@@ -461,7 +467,7 @@
 <p>Type a name or part of a tag. Add Type, Style and Character filters to narrow the list. Click the × on a filter chip to remove that choice. Use the star on a row or in the toolbar to mark a favorite. <strong>Favorites only</strong> filters the list.</p>
 <p>Press Down Arrow in search to hear the first result. Use Up and Down to continue. Enter accepts the selection. Esc returns focus to search and leaves the last audition active. Browsing can load a pattern along with the sound. Save your edits first.</p>
 <h2>Use the panel</h2>
-<p>Banks A–D hold 64 sounds. Bank E starts with <strong>E01 Fake Delay</strong>. Search <strong>dark-ana</strong> to find the ten sounds from Dark Ana at <strong>E02–E11</strong>. Try E05 Breathing Strings with a held chord or E11 Clockwork Hats for its 16-step pattern. User sounds follow the 75 factory sounds. Use Cursor to choose bank or slot, then use the arrows.</p>
+<p>Banks A–D hold 64 sounds. Bank E starts with <strong>E01 Fake Delay</strong>. Search <strong>dark-ana</strong> for E02–E11 or <strong>substansive-drums</strong> for E12–F01. Try the wheel on <strong>E14 Pedal Hats</strong> or switch on the chorus in <strong>F01 Tripwire Bass</strong>. User sounds follow the 81 factory sounds. Use Cursor to choose bank or slot, then use the arrows.</p>
 <blockquote>
 <p>Click Name, Type, Author or Bank to sort. Click again to reverse the order. <strong>Empty</strong> means the selected slot has no stored sound.</p>
 </blockquote>
