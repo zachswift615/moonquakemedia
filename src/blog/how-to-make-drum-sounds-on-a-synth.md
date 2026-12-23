@@ -104,9 +104,31 @@ Load **E13 Smack Snare**. A real snare is a drum head and a set of wires, so bui
 
 There is one more trick in the envelope. The amp envelope's Decay is set to its full **10 seconds**, and the **Release** is **200 ms**. The length of the hit comes from how long you hold the key. Tap for a tight backbeat, hold for a long rattle.
 
-The rest is effects. The EQ lifts 200 Hz for body and 5 kHz for crack, and dips around 485 Hz where snares sound boxy. After that come a compressor and a short reverb.
+### EQ, compression and a short room
 
-{% blogshot "/images/blog/how-to-make-drum-sounds-on-a-synth/snare-fx.webp", "Smack Snare's effects: a parametric EQ with boosts near 210 Hz and 5.3 kHz and a cut near 485 Hz, followed by a compressor and a reverb", "The snare's EQ curve, with the compressor and reverb after it. Click to enlarge." %}
+The patch is only half of this snare. Three effects do the rest, and you have been hearing them in the clips so far. Here is what each one adds.
+
+**EQ.** It lifts 200 Hz for body and 5 kHz for crack, and dips around 485 Hz where snares sound boxy.
+
+{% blogshot "/images/blog/how-to-make-drum-sounds-on-a-synth/snare-fx.webp", "Smack Snare's effects: a parametric EQ with boosts near 210 Hz and 5.3 kHz and a cut near 485 Hz, followed by a compressor and a reverb", "The snare's EQ curve. Click to enlarge." %}
+
+{% clip "/audio/blog/how-to-make-drum-sounds-on-a-synth/snare-4-eq-only.mp3", "EQ only: no compressor, no reverb" %}
+
+**Compressor.** The important setting is the **attack**, at about **20 ms**. That is slow enough to let the crack through untouched before the compressor clamps down on what follows. The rest is a **3:1** ratio, a threshold near **-17 dB**, a **56 ms** release so it recovers before the next hit, and a little makeup gain.
+
+{% blogshot "/images/blog/how-to-make-drum-sounds-on-a-synth/snare-compressor.webp", "Smack Snare's compressor: threshold -16.93 dB, ratio 3 to 1, knee 6 dB, attack 19.7 ms, release 56.3 ms and makeup 1.7 dB", "A slow attack keeps the crack. Click to enlarge." %}
+
+{% clip "/audio/blog/how-to-make-drum-sounds-on-a-synth/snare-5-compressor.mp3", "With the compressor" %}
+
+People reach for a compressor to even things out. Here it does the opposite. In these recordings the first 10 ms gets about 3 dB louder and the body behind it drops by about 4 dB, so the hit snaps. If you set the attack to 1 ms instead, you lose the crack and keep the thud.
+
+**Reverb.** The size is **Large** but the decay is only **half a second**. That gives you the width of a big room without a tail that washes over the next beat. Wet is at **65%** with the dry signal still at full, and Damping near **50%** takes some shine off the echoes.
+
+{% blogshot "/images/blog/how-to-make-drum-sounds-on-a-synth/snare-reverb.webp", "Smack Snare's reverb: Large size, 0.52 second decay, 48 percent damping, 65 percent wet and 100 percent dry", "A large room that stops quickly. Click to enlarge." %}
+
+{% clip "/audio/blog/how-to-make-drum-sounds-on-a-synth/snare-6-reverb.mp3", "With the compressor and the reverb: the finished snare" %}
+
+The order matters. With the reverb after the compressor, the room rings out on its own. Drag the reverb in front and the compressor starts pumping the room as well, which is a great effect when you want it and a messy one when you do not.
 
 ## The hi-hat: open it with the wheel
 
@@ -168,6 +190,10 @@ A sine, or the closest thing you have. A self-oscillating filter makes a nearly 
 ### Why does my synth kick sound weak?
 
 Usually it is the pitch envelope. If the pitch does not fall fast enough, there is no knock. Try a filter or pitch decay between 30 and 60 ms, then add a little drive so the overtones reach small speakers.
+
+### Should I compress a synth snare?
+
+It helps. Use a slow attack, around 20 ms, so the crack gets through before the compressor pulls down the body. A fast attack does the reverse and dulls the hit. Put a short reverb after it to place the snare in a room.
 
 ### How do I make a synth kick sound more acoustic?
 
