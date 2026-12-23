@@ -76,13 +76,35 @@ Drive adds overtones, which is how a bass gets heard on a phone. It also evens o
 
 A little glide makes a programmed line sound played. If you only want it on some notes, turn on **Legato**. Then only overlapping notes slide, and you choose which ones by how you play.
 
+### Legato or staccato: the Multi Trig buttons
+
+Overlapping notes raise another question: should each one get its own pluck? That is what **Multi Trig** decides, and each envelope has its own button.
+
+Here is a line where every note overlaps the next, with Multi Trig **off** and glide switched off so you can hear it clearly.
+
+{% clip "/audio/blog/how-to-make-a-moog-style-bass-patch/multi-trig-off.mp3", "Overlapping notes, Multi Trig off" %}
+
+Only the first note has an attack. The rest just change pitch inside the same envelope, like a horn player slurring a phrase in one breath. Now the same notes with Multi Trig **on** for the filter envelope.
+
+{% clip "/audio/blog/how-to-make-a-moog-style-bass-patch/multi-trig-on.mp3", "The same notes, Multi Trig on for the filter envelope" %}
+
+{% blogshot "/images/blog/how-to-make-a-moog-style-bass-patch/bass-multitrig.webp", "Close-up of the filter envelope with its Multi Trig button lit and Reset, Sync, Loop and Latch On switched off", "Multi Trig lit on the filter envelope only." %}
+
+Every note plucks again, even though your fingers never left the keys.
+
+- **Off** lets your playing decide. Overlap the notes for smooth, leave a gap for a fresh attack. This is the classic mono synth feel.
+- **On** gives every note an attack, however sloppily you play it. Good for fast sequenced lines.
+- **On for the filter, off for the amp** is a nice middle. Each note speaks, but the level flows through without a bump.
+
+A note played after a gap always starts both envelopes, whichever way the buttons are set.
+
 ## A dirtier one to take apart
 
 For a finished example with more attitude, load **F01 Tripwire Bass** in Substansive. I adapted it from Trigger-Bass, a preset Moog Music made for the Subsequent 37.
 
 {% clip "/audio/blog/how-to-make-a-moog-style-bass-patch/tripwire.mp3", "Tripwire Bass" %}
 
-It follows the same plan, with one big difference: there is no sub. The weight comes from Osc 1 at **16'**, and the grit comes from the bottom knob in the mixer.
+It follows the same plan, and it uses that last Multi Trig setting: on for the filter, off for the amp. The big difference is that there is no sub. The weight comes from Osc 1 at **16'**, and the grit comes from the bottom knob in the mixer.
 
 {% blogshot "/images/blog/how-to-make-a-moog-style-bass-patch/tripwire-close.webp", "Close-up of Tripwire Bass: Osc 1 at 16 feet, Osc 2 at 8 feet on a narrow pulse, the sub switched off, and the FDBK level at 8", "Tripwire Bass. The FDBK knob is at 8." %}
 
@@ -109,6 +131,10 @@ Two slightly detuned oscillators, a sub an octave below, and some drive. The fil
 ### What filter slope is best for bass?
 
 24 dB per octave is the classic choice. It darkens the note and leaves the low end alone. Try 12 dB when the bass has to be heard over a busy mix.
+
+### What does Multi Trig do on a synth?
+
+It decides whether a note played while another is still held restarts the envelope. Off, overlapping notes share one envelope and sound legato. On, every note gets its own attack.
 
 ### Should a synth bass be mono or poly?
 
