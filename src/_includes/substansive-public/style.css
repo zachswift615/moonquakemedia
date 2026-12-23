@@ -46,6 +46,11 @@ h2.tag{margin:0 0 24px;font-size:clamp(16px,1.3vw,20px);line-height:1.4}
 .walk a,.controls a{min-width:0;display:block;cursor:zoom-in}
 .walk img{box-shadow:0 0 0 1px #ffffff20,0 18px 46px #0004}
 .walk .desc{max-width:470px}
+.lede{max-width:none;margin-bottom:26px}
+.guides{list-style:none;margin:0;padding:0;min-width:0}
+.guides li{border-top:1px solid var(--line)}.guides li:last-child{border-bottom:1px solid var(--line)}
+.guides a{display:block;padding:24px 0}.guides h3{line-height:1.2;margin-bottom:8px;transition:color .2s}.guides a:hover h3{color:var(--fire)}
+.guides p{color:var(--soft);font-size:clamp(16px,1.2vw,18px);line-height:1.58;max-width:60ch}
 .questions{min-width:0}
 .questions details{border-top:1px solid var(--line)}
 .questions details:last-child{border-bottom:1px solid var(--line)}

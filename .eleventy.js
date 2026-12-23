@@ -61,6 +61,19 @@ module.exports = function(eleventyConfig) {
     }).filter((x) => x.q && x.a);
   });
 
+  // The same for a hand-written page whose FAQ is a list of <details><summary>: the Substansive page.
+  eleventyConfig.addFilter("faqFromDetails", (content) => {
+    const strip = (s) => s.replace(/<\/p>\s*<p>/g, ' ').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&')
+      .replace(/\s+/g, ' ').trim();
+    return [...String(content || '').matchAll(/<summary>(.*?)<\/summary>(.*?)<\/details>/gs)]
+      .map(([, q, a]) => ({ q: strip(q), a: strip(a) }));
+  });
+
+  // Blog posts about Substansive, newest first, for the product page.
+  eleventyConfig.addCollection("substansive", (api) => api.getFilteredByGlob("src/blog/*.md")
+    .filter((post) => (post.data.tags || []).includes("substansive"))
+    .sort((a, b) => new Date(b.data.date) - new Date(a.data.date)));
+
   // Lucide icon shortcode
   eleventyConfig.addShortcode("icon", function(iconName, className = "") {
     const iconPath = path.join(__dirname, 'node_modules/lucide-static/icons', `${iconName}.svg`);
@@ -120,10 +133,13 @@ module.exports = function(eleventyConfig) {
   // one line, because a line break inside an HTML block ends it in Markdown.
   // An optional fourth argument sets the shown width in pixels, for a strip too small to read at
   // half size.
+  // Substansive's panel is a rendered photograph, so its pictures are WebP and fall back to JPEG: a
+  // PNG fallback of one is several megabytes.
   eleventyConfig.addAsyncShortcode("blogshot", async function(src, alt, caption = "", width = 0) {
+    const fallback = src.endsWith(".webp") ? "jpeg" : "png";
     const metadata = await Image(path.join(__dirname, "src", src), {
       widths: [640, 1024, 1600, "auto"],
-      formats: ["avif", "webp", "png"],
+      formats: ["avif", "webp", fallback],
       outputDir: path.join(__dirname, "_site", "img"),
       urlPath: "/img/",
       cacheOptions: { duration: "30d", directory: ".cache" },
@@ -131,7 +147,7 @@ module.exports = function(eleventyConfig) {
       sharpWebpOptions: { quality: 82 },
       sharpAvifOptions: { quality: 58 },
     });
-    const natural = metadata.png[metadata.png.length - 1].width;
+    const natural = metadata[fallback][metadata[fallback].length - 1].width;
     const shown = Math.min(672, width || Math.round(natural / 2));
     const html = generateImageHTML(metadata, {
       alt,
@@ -144,6 +160,13 @@ module.exports = function(eleventyConfig) {
     // A full window shrunk into the column is too small to read, so it opens at full size.
     const body = natural / 2 > 672 ? `<a href="${src}" title="Open at full size">${html}</a>` : html;
     return `<figure style="margin:2em 0;">${body}${cap}</figure>`;
+  });
+
+  // An audio example in a blog post: `{% clip "/audio/blog/<post>/x.mp3", "What it plays" %}`. Only its
+  // length loads until it is played. The script at the foot of layouts/blog.njk stops one when another starts.
+  eleventyConfig.addShortcode("clip", function(src, label) {
+    const name = String(label).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+    return `<figure class="mq-clip"><figcaption>${name}</figcaption><audio controls preload="metadata" src="${src}" aria-label="${name}"></audio></figure>`;
   });
 
   // A Listen2 user-guide screenshot: `{% l2shot "reader-iphone" %}`, or several side by side:
@@ -202,6 +225,7 @@ module.exports = function(eleventyConfig) {
 
   // Copy static assets
   eleventyConfig.addPassthroughCopy("src/images");
+  eleventyConfig.addPassthroughCopy("src/audio");
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/robots.txt");
   // IndexNow ownership key (see the IndexNow step in .github/workflows/deploy.yml).

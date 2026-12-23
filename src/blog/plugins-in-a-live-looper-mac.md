@@ -1,6 +1,7 @@
 ---
 title: "How to Use Your Audio Unit and VST3 Plug-ins in a Live Looper on a Mac"
 date: 2026-11-05T18:00:00-06:00
+updated: 2026-12-23T18:00:00-06:00
 description: "Put your own amp sims, reverbs and synths into a live looper on your Mac: on an input, on a loop track or as an instrument, with MIDI mapping, automation, macros and presets, and a crash that takes out one slot instead of the set."
 tags:
   - how-to
@@ -25,7 +26,7 @@ A plug-in that fails its scan goes on a blocklist with the reason, and LOOM does
 
 **On a loop track.** Put a reverb or a delay on a loop track. The plug-in processes the loop as it plays, so you can change it later without re-recording anything.
 
-**As an instrument.** On an instrument track, choose a plug-in synth in place of LOOM's own instrument. You play it live from your MIDI keyboard or controller, and the track loops what you played.
+**As an instrument.** On an instrument track, choose a plug-in synth in place of LOOM's own instrument. You play it live from your MIDI keyboard or controller, and the track loops what you played. If you need one to start with, [Substansive](/substansive/) is a synth I make that is free on Mac and Windows, and it can [play the drums too](/blog/how-to-make-drum-sounds-on-a-synth/).
 
 Each track and input has eight effect slots, and you can mix plug-ins with LOOM's own effects in the same chain.
 

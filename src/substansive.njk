@@ -1,21 +1,31 @@
 ---
 title: Substansive
 permalink: /substansive/
+seoTitle: "Substansive: Free Analog-Style Synth Plugin for Mac and Windows"
+description: "Free eight-voice subtractive synth for Mac and Windows: AU, VST3 and standalone, a ladder filter, 64-step sequencer, four effects slots and 81 sounds."
 ---
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Substansive | Moonquake Media</title>
-<meta name="description" content="Download Substansive, a free eight-voice synthesizer for personal and commercial use. All features are included forever.">
+<title>{{ seoTitle }}</title>
+<meta name="description" content="{{ description }}">
 <meta name="theme-color" content="#111113">
-<link rel="canonical" href="https://moonquakemedia.com/substansive/">
-<meta property="og:title" content="Substansive | Moonquake Media">
-<meta property="og:description" content="Listen to the demo track. Every sound comes from Substansive.">
-<meta property="og:type" content="website"><meta property="og:url" content="https://moonquakemedia.com/substansive/">
-<meta property="og:image" content="https://moonquakemedia.com/substansive/media/automation.jpg">
+<link rel="canonical" href="{{ site.url }}/substansive/">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="{{ seoTitle }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:type" content="website"><meta property="og:url" content="{{ site.url }}/substansive/">
+<meta property="og:image" content="{{ site.url }}/images/og-substansive.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Substansive front panel, a free synthesizer for Mac and Windows">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ seoTitle }}">
+<meta name="twitter:description" content="{{ description }}">
+<meta name="twitter:image" content="{{ site.url }}/images/og-substansive.png">
 <link rel="icon" href="assets/app-icon.png" type="image/png">
 <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-<link rel="stylesheet" href="style.css?v=5"><script src="player.js?v=4" defer></script></head>
+<link rel="stylesheet" href="style.css?v=6"><script src="player.js?v=4" defer></script></head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap"><a href="/" class="brand" aria-label="Moonquake home"><img src="assets/icon.svg" width="30" height="30" alt="">Moonquake</a>
@@ -25,6 +35,7 @@ permalink: /substansive/
 <div><p class="tag"><i></i> Inspired by a modern classic</p>
 <h1>Substansive<span>.</span></h1></div>
 <div class="intro-text">
+<p class="desc lede">A free eight-voice software synthesizer for Mac and Windows, with a ladder filter, a 64-step sequencer and four effects slots. Runs as an Audio Unit, a VST3 plug-in or on its own.</p>
 <div class="installers">
 {% for file in substansiveReleases.downloads %}
 <a class="primary" href="{{ file.downloadUrl }}">{% if file.isTrial %}{{ file.platform }} trial{% else %}Download for {{ file.platform }}{% endif %} <span>{{ file.version }} ↓</span></a>
@@ -95,15 +106,28 @@ permalink: /substansive/
 <section class="wrap pair" id="faq" aria-labelledby="faq-title">
 <div><h2 class="tag" id="faq-title"><b>06</b> FAQ</h2></div>
 <div class="questions">
+{% set faqHtml %}
 <details open><summary>Is Substansive really free?</summary><p>Yes. From version 1.0.2 onward, every feature is free forever. You can play, save sounds and reopen projects offline without an account or a licence.</p></details>
 <details><summary>What does the $39 supporter licence do?</summary><p>It’s a one-time purchase that helps fund development. Activate it under Moonquake to see Supporter Edition and a thank-you. Everyone gets the same instrument.</p></details>
 <details><summary>What if my old trial expired?</summary><p>Install <a href="#top">version 1.0.2 or later</a> and reopen your project. Playback works again without activation. If you already bought a licence, the update recognizes it on the same computer.</p></details>
 <details><summary>Can I release music made with Substansive?</summary><p>Yes. You can use the factory sounds and your own patches in commercial recordings and live performances. You keep the rights to your music. See the <a href="/legal/substansive-terms/">terms of use</a> for details.</p></details>
+<details><summary>What hardware is Substansive modeled on?</summary><p>The panel, signal path and modulation follow the Moog Subsequent 37, a two-oscillator analog synth with a two-note Duo mode. The polyphony, unison and effects are our additions. Here is <a href="/blog/minimoog-vs-subsequent-37-software-synth/">how that design differs from a Minimoog</a>.</p><p>Substansive is an independent product. Moog and Subsequent 37 are trademarks of Moog Music, which has no connection with Moonquake Media and does not endorse Substansive.</p></details>
+<details><summary>Which systems and plug-in formats does it support?</summary><p>On a Mac, Substansive runs as an Audio Unit, a VST3 plug-in and a standalone app on macOS 12 or later, on Apple silicon and Intel. On Windows, it runs as a VST3 plug-in and a standalone app with ASIO support on 64-bit Windows 10 or later.</p></details>
 <details><summary>Do I need a DAW or a MIDI keyboard?</summary><p>No. The standalone app lets you program and play the built-in sequencer without either. The on-screen keys are mainly a visual reference. You can click them to trigger sounds, but they offer limited control.</p><p>To get the most out of Substansive, send MIDI sequences from a DAW or play live with a MIDI controller.</p></details>
+{% endset %}{{ faqHtml | safe }}
 </div>
 </section>
+<section id="guides" class="wrap pair" aria-labelledby="guides-title">
+<div><h2 class="tag" id="guides-title"><b>07</b> Learn</h2>
+<p class="desc">Sound design guides with settings, close-ups and audio you can check against your own patch.</p></div>
+<ul class="guides">
+{%- for post in collections.substansive %}
+<li><a href="{{ post.url }}"><h3>{{ post.data.title }}</h3><p>{{ post.data.excerpt }}</p></a></li>
+{%- endfor %}
+</ul>
+</section>
 <section id="support" class="wrap pair">
-<div><h2 class="tag"><b>07</b> Studio guide</h2>
+<div><h2 class="tag"><b>08</b> Studio guide</h2>
 <p class="desc">The manual covers installation, audio and MIDI settings, sound design, sequencing and preset management.</p>
 <div class="installers">
 <a class="primary" href="manual/">Read the manual ↗</a>
@@ -116,6 +140,69 @@ permalink: /substansive/
 <div><h3>Support</h3><p>For help with setup or a licence, email <a href="mailto:support@moonquakemedia.com?subject=Substansive">support@moonquakemedia.com</a>.</p></div>
 </div></section>
 </main>
-<footer class="wrap"><div><a class="brand" href="https://moonquakemedia.com/"><img src="assets/icon.svg" width="24" height="24" alt="">Moonquake</a><div class="links"><a href="version/">Versions</a><a href="/legal/substansive-privacy/">Privacy</a><a href="/legal/substansive-terms/">Terms</a><a href="#top">Back to top ↑</a></div></div>
+<footer class="wrap"><div><a class="brand" href="https://moonquakemedia.com/"><img src="assets/icon.svg" width="24" height="24" alt="">Moonquake</a><div class="links"><a href="/blog/">Blog</a><a href="/loom/">LOOM live looper</a><a href="version/">Versions</a><a href="/legal/substansive-privacy/">Privacy</a><a href="/legal/substansive-terms/">Terms</a><a href="#top">Back to top ↑</a></div></div>
 <p>© 2026 Moonquake Media.{% if substansiveReleases.hasWindows %} ASIO is a trademark of Steinberg Media Technologies GmbH, registered in Europe and other countries.{% endif %}</p></footer>
+{% include "components/site-jsonld.njk" %}
+{%- set faq = faqHtml | faqFromDetails %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "{{ site.url }}/substansive/#software",
+      "name": "Substansive",
+      "alternateName": "Substansive synthesizer",
+      "description": {{ description | dump | safe }},
+      "url": "{{ site.url }}/substansive/",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Software synthesizer",
+      "operatingSystem": "macOS 12 or later, Windows 10 or later",
+      "softwareVersion": "{{ substansiveReleases.latest.version }}",
+      "downloadUrl": [{% for file in substansiveReleases.downloads %}"{{ file.downloadUrl }}"{% if not loop.last %}, {% endif %}{% endfor %}],
+      "releaseNotes": "{{ site.url }}/substansive/version/",
+      "softwareHelp": { "@type": "CreativeWork", "url": "{{ site.url }}/substansive/manual/" },
+      "image": "{{ site.url }}/images/og-substansive.png",
+      "screenshot": [
+        "{{ site.url }}/substansive/media/automation.jpg",
+        "{{ site.url }}/substansive/media/oscillators.webp",
+        "{{ site.url }}/substansive/media/filter.webp",
+        "{{ site.url }}/substansive/media/modulation.webp",
+        "{{ site.url }}/substansive/media/voices.webp",
+        "{{ site.url }}/substansive/media/grid.webp",
+        "{{ site.url }}/substansive/media/effects.webp"
+      ],
+      "featureList": [
+        "Audio Unit, VST3 and standalone on macOS, VST3 and standalone with ASIO on Windows",
+        "Two oscillators with continuously variable waveforms, a sub oscillator and pink noise",
+        "Low-pass ladder filter with 6, 12, 18 and 24 dB per octave slopes, resonance and MultiDrive",
+        "Mono, two-note Duo and eight-voice Poly modes, with two-voice and four-voice unison",
+        "Two looping envelopes and two modulation buses with programmable sources and destinations",
+        "Arpeggiator and 64-step sequencer with rests, skips, ties and ratchets",
+        "Four effects slots: overdrive, parametric EQ, compressor, chorus, delay and reverb",
+        "81 factory sounds"
+      ],
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "{{ site.url }}/substansive/" },
+      "author": { "@id": "{{ site.url }}/#organization" },
+      "publisher": { "@id": "{{ site.url }}/#organization" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "{{ site.name }}", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Substansive", "item": "{{ site.url }}/substansive/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {%- for item in faq %}
+        { "@type": "Question", "name": {{ item.q | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | dump | safe }} } }{% if not loop.last %},{% endif %}
+        {%- endfor %}
+      ]
+    }
+  ]
+}
+</script>
 </body></html>

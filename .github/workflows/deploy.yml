@@ -48,7 +48,7 @@ jobs:
           path: |
             .cache
             _site/img
-          key: eleventy-img-${{ hashFiles('src/assets/loom/*.png', 'src/assets/loom/*.jpg') }}
+          key: eleventy-img-${{ hashFiles('src/assets/loom/*.png', 'src/assets/loom/*.jpg', 'src/images/blog/**') }}
           restore-keys: eleventy-img-
 
       - name: Build

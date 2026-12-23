@@ -18,7 +18,17 @@ eleventyExcludeFromCollections: true
     <image:image><image:loc>{{ site.url }}/assets/loom/{{ shot }}.png</image:loc></image:image>
     {%- endfor %}
     {%- endif %}
+    {%- if page.url == "/substansive/" %}
+    {%- for shot in ["automation.jpg", "oscillators.webp", "filter.webp", "modulation.webp", "voices.webp", "grid.webp", "effects.webp"] %}
+    <image:image><image:loc>{{ site.url }}/substansive/media/{{ shot }}</image:loc></image:image>
+    {%- endfor %}
+    {%- endif %}
   </url>
   {%- endif %}
   {%- endfor %}
+  {#- The Substansive manual is copied as it is, so it is in no collection. #}
+  <url>
+    <loc>{{ site.url }}/substansive/manual/</loc>
+    <lastmod>{{ "src/_includes/substansive-public/manual/index.html" | gitLastmod }}</lastmod>
+  </url>
 </urlset>
