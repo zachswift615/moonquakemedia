@@ -25,6 +25,7 @@ Press **Init** for an empty patch. You get one oscillator on a sawtooth.
 - Filter Slope: **24 dB**
 - Cutoff: **300 Hz**
 - Resonance: **0**
+- Amp envelope: Attack **10 ms**, Release **125 ms**, so the notes start and stop without a click
 
 {% clip "/audio/blog/how-to-make-a-moog-style-bass-patch/step-1-one-saw.mp3", "Step 1: one sawtooth through the filter" %}
 
@@ -41,7 +42,7 @@ It is low, and it is flat. Every note starts and ends the same way.
 
 The sub is a square wave an octave down, and it is the floor of the sound. The second saw is there to rub against the first. **Beat Freq** sets that offset in hertz instead of cents, so the slow swell takes two seconds on every note. With ordinary detune, high notes would wobble faster than low ones.
 
-Go easy on the sub. If it is louder than the oscillators, the bass sounds huge alone and disappears in a mix.
+Go easy on the sub. If it is louder than the oscillators, the bass sounds huge alone and disappears in a mix. The manual has more on [balancing the sources](/substansive/manual/#mixer).
 
 {% blogshot "/images/blog/how-to-make-a-moog-style-bass-patch/bass-built.webp", "Close-up of the finished patch: both oscillators on saw at 8 feet, Osc 1, Sub 1 and Osc 2 lit in the mixer, cutoff near 300 Hz, resonance at 2.5 and MultiDrive at 4.5", "The finished patch: two saws and a sub into a 24 dB filter." %}
 
@@ -56,7 +57,7 @@ This is the step that turns a tone into a bass. Leave the cutoff where it is and
 
 {% clip "/audio/blog/how-to-make-a-moog-style-bass-patch/step-3-envelopes.mp3", "Step 3: the filter opens and closes on every note" %}
 
-The filter's decay time is the most important number in the patch. Short is a pluck. Long is a "wow." Set it while the track is playing, because the right length depends on the tempo.
+The filter's decay time is the most important number in the patch. Short is a pluck. Long is a "wow." Set it while the track is playing, because the right length depends on the tempo. The manual walks through [each envelope stage](/substansive/manual/#envelopes).
 
 {% blogshot "/images/blog/how-to-make-a-moog-style-bass-patch/bass-env.webp", "Close-up of the bass patch's envelopes. The filter envelope is short with low sustain and the amplifier envelope is longer with sustain at 6", "The filter envelope on top is much shorter than the amp envelope below it." %}
 
@@ -96,7 +97,7 @@ Every note plucks again, even though your fingers never left the keys.
 - **On** gives every note an attack, however sloppily you play it. Good for fast sequenced lines.
 - **On for the filter, off for the amp** is a nice middle. Each note speaks, but the level flows through without a bump.
 
-A note played after a gap always starts both envelopes, whichever way the buttons are set.
+A note played after a gap always starts both envelopes, whichever way the buttons are set. See [retrigger and loop](/substansive/manual/#gates) in the manual for Reset, Sync and Loop.
 
 ## A dirtier one to take apart
 
@@ -113,6 +114,8 @@ It follows the same plan, and it uses that last Multi Trig setting: on for the f
 {% clip "/audio/blog/how-to-make-a-moog-style-bass-patch/tripwire-no-feedback.mp3", "Tripwire Bass without feedback" %}
 
 Turn feedback up slowly, with your monitors down. It can jump.
+
+The manual also has its own bass to build, a short [plucked one](/substansive/manual/#patch) that makes a good next patch.
 
 ## Three ways to change it
 

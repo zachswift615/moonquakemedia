@@ -131,7 +131,7 @@ What it adds:
 
 **Where it is weaker:** it is new, and it is not a Minimoog. There is no third oscillator, so the classic three-saw lead takes unison instead. There is no AAX version for Pro Tools and no Linux version. If the Model D is the sound in your head, get one of the plug-ins above.
 
-**Price:** free, for commercial work too, with every feature and no account. There is an optional $39 supporter licence that unlocks nothing.
+**Price:** free, for commercial work too, with every feature and no account. There is an optional $39 supporter licence that unlocks nothing. You can read [the whole manual](/substansive/manual/) before you install it.
 
 I wrote a separate post about [what changes between a Minimoog and a Subsequent 37](/blog/minimoog-vs-subsequent-37-software-synth/), with audio.
 

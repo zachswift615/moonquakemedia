@@ -20,7 +20,7 @@ Here is a beat I made that way. There are no samples in it.
 
 {% clip "/audio/blog/how-to-make-drum-sounds-on-a-synth/loop-drums.mp3", "Kick, snare and hats, all from one synth" %}
 
-I am using [Substansive](/substansive/), the free synth I build, and these drums ship with it. If you want to follow along, open the Library, search for `substansive-drums` and load each sound as we get to it. The ideas carry over to whatever synth you have.
+I am using [Substansive](/substansive/), the free synth I build, and these drums ship with it. If you want to follow along, open the Library, search for `substansive-drums` and load each sound as we get to it. The ideas carry over to whatever synth you have, and I link to the [manual](/substansive/manual/) where it goes deeper.
 
 ## The kick: let the filter do the work
 
@@ -80,7 +80,7 @@ Play steps 3 and 4 back to back. Now there is a snap at the front and a papery r
 
 The noise channel in the mixer is still off. You are not hearing noise laid on top of a kick. You are hearing the filter being shaken at random while it rings, so the rattle belongs to the drum: it starts with the hit, follows its level and dies away with it. In the recording, the range from 1 to 5 kHz comes up by about 47 dB.
 
-A little goes a long way. Push Filter Amt further and the pitch starts to break up.
+A little goes a long way. Push Filter Amt further and the pitch starts to break up. The manual lists [every source you can program](/substansive/manual/#expression).
 
 Two effects run through all four clips: an EQ that cuts some low mids, and a compressor. There is also a reverb in the third slot, switched off, if you want a room around it.
 
@@ -128,7 +128,7 @@ People reach for a compressor to even things out. Here it does the opposite. In 
 
 {% clip "/audio/blog/how-to-make-drum-sounds-on-a-synth/snare-6-reverb.mp3", "With the compressor and the reverb: the finished snare" %}
 
-The order matters. With the reverb after the compressor, the room rings out on its own. Drag the reverb in front and the compressor starts pumping the room as well, which is a great effect when you want it and a messy one when you do not.
+The order matters. With the reverb after the compressor, the room rings out on its own. Drag the reverb in front and the compressor starts pumping the room as well, which is a great effect when you want it and a messy one when you do not. The manual covers [tone and dynamics](/substansive/manual/#tone) and [width and space](/substansive/manual/#space).
 
 ## The hi-hat: open it with the wheel
 
@@ -144,7 +144,7 @@ A drummer opens a hat by lifting a foot, and the hit gets both louder and longer
 
 - **MOD 1** raises the **noise level**.
 - **MOD 2** goes to **EG Time**, which stretches the decay and the release together.
-- Both use **Constant On** as their source, with **Mod Wheel** depth at **100%**. Constant On is a steady value, so the wheel alone decides how much gets through.
+- Both use **Constant On** as their source, with **Mod Wheel** depth at **100%**. Constant On is a steady value, so the wheel alone decides how much gets through. The manual explains [adding expression](/substansive/manual/#expression) this way.
 
 {% blogshot "/images/blog/how-to-make-drum-sounds-on-a-synth/hat-wheel.webp", "Substansive's MOD 1 page with the source set to Constant On, the destination set to Noise and the Mod Wheel depth at 100 percent", "MOD 1's controller page. The wheel has full control and nothing else has any." %}
 
@@ -169,7 +169,7 @@ Some things to try next:
 - **A tom:** take the kick, raise the cutoff to about 100 Hz and stretch the filter envelope's decay to 150 ms.
 - **A clap:** take the snare, turn off Osc 1 and shorten the hit.
 - **A different snare per section:** the snare's pitch follows the keyboard, so play it a few keys higher in the chorus.
-- **Movement without the wheel:** Substansive's sequencer has a modulation row, so it can accent single hats for you.
+- **Movement without the wheel:** Substansive's sequencer has a modulation row, so it can accent single hats for you. The manual has [a hi-hat example](/substansive/manual/#performance) to copy.
 
 ## Play the beat live
 
