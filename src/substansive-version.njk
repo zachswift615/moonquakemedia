@@ -29,6 +29,18 @@ permalink: /substansive/version/index.html
 <article id="v{{ release.version }}">
 <p class="tag">{{ release.date }}</p>
 <h3>Substansive {{ release.version }}</h3>
+{% if release.version == "1.2.0" %}
+<h3>Smoother cutoff sweeps</h3>
+<p>Dragging Cutoff now glides between knob positions. An 8 ms ramp also smooths cutoff changes from MIDI and host automation. Envelopes, keyboard tracking and modulation keep their timing.</p>
+<h3>More consistent waveform morphing</h3>
+<p>Sweeping Wave from saw to square keeps the fundamental present through the middle of the transition. Turning past square now narrows the pulse continuously.</p>
+<h3>Cleaner high notes and resonance</h3>
+<p>High notes produce fewer stray tones, especially with narrow pulses. The ladder filter now runs at four times the host sample rate to reduce aliasing at high cutoff and resonance. This uses more CPU, especially at high resonance. Plug-in latency stays the same.</p>
+<h3>Existing projects</h3>
+<p>When you reopen a project made with the 1.1 engine, every instance automatically uses the improved oscillators and filter. Duplicated tracks get the improvements too. Your settings, automation and 20-sample plug-in latency stay the same, but the sound can change. Check waveform morphs, cutoff sweeps and high notes before your next bounce.</p>
+<p>Instances saved with the older zero-latency engine keep their original sound and timing. The standalone app uses the updated engine.</p>
+
+{% endif %}
 {% if release.version == "1.1.0" %}
 <p><strong>Before updating:</strong> Saved sounds can play differently. Square, Saw and Ramp now sweep in one direction from the knob setting. Positive EG Time modulation lengthens envelopes and negative modulation shortens them. Noise, gain and feedback can reach higher levels. Bounce any parts you want to preserve exactly.</p>
 <p>Teal markers and the EQ curve follow modulation while you edit the base settings. Drag effects to reorder them without losing assignments. Reset an effect in place or remove it to clear its settings.</p>
