@@ -1,8 +1,8 @@
 ---
 title: Substansive
 permalink: /substansive/
-seoTitle: "Substansive: Free Analog-Style Synth Plugin for Mac and Windows"
-description: "Free eight-voice subtractive synth for Mac and Windows: AU, VST3 and standalone, a ladder filter, 64-step sequencer, four effects slots and 81 sounds."
+seoTitle: "Substansive: Free Moog Subsequent 37 Emulation (VST3, AU)"
+description: "Free Moog Subsequent 37 emulation for Mac and Windows. A Moog-style synth as a VST3, AU or standalone app, with Duo mode, eight voices and effects."
 ---
 <!doctype html>
 <html lang="en"><head>
@@ -18,24 +18,24 @@ description: "Free eight-voice subtractive synth for Mac and Windows: AU, VST3 a
 <meta property="og:type" content="website"><meta property="og:url" content="{{ site.url }}/substansive/">
 <meta property="og:image" content="{{ site.url }}/images/og-substansive.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Substansive front panel, a free synthesizer for Mac and Windows">
+<meta property="og:image:alt" content="The Substansive front panel, a free Moog Subsequent 37 emulation for Mac and Windows">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ seoTitle }}">
 <meta name="twitter:description" content="{{ description }}">
 <meta name="twitter:image" content="{{ site.url }}/images/og-substansive.png">
 <link rel="icon" href="assets/app-icon.png" type="image/png">
 <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-<link rel="stylesheet" href="style.css?v=8"><script src="player.js?v=5" defer></script></head>
+<link rel="stylesheet" href="style.css?v=9"><script src="player.js?v=5" defer></script></head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap"><a href="/" class="brand" aria-label="Moonquake home"><img src="assets/icon.svg" width="30" height="30" alt="">Moonquake</a>
 <nav aria-label="Main"><a href="#listen">Listen</a><a href="#panel">Instrument</a><a href="manual/">Manual ↗</a><a href="#faq">FAQ</a><a href="#support">Support</a></nav></header>
 <main id="main">
 <section class="intro wrap">
-<div><p class="tag"><i></i> Inspired by a modern classic</p>
+<div><p class="tag"><i></i> Moog Subsequent 37 emulation</p>
 <h1>Substansive<span>.</span></h1></div>
 <div class="intro-text">
-<p class="desc lede">A free eight-voice software synthesizer for Mac and Windows. It has a ladder filter, two modulation buses with more than 80 destinations, two looping envelopes, a 64-step sequencer and four effects slots. Runs as an Audio Unit, a VST3 plug-in or on its own.</p>
+<p class="desc lede">A free software emulation of the Moog Subsequent 37 for Mac and Windows. It has the ladder filter, two looping envelopes, two modulation buses and a 64-step sequencer, then adds eight-voice polyphony and four effects slots. Runs as an Audio Unit, a VST3 plug-in or on its own.</p>
 <div class="installers">
 {% for file in substansiveReleases.downloads %}
 <a class="primary" href="{{ file.downloadUrl }}">{% if file.isTrial %}{{ file.platform }} trial{% else %}Download for {{ file.platform }}{% endif %} <span>{{ file.version }} ↓</span></a>
@@ -70,13 +70,13 @@ description: "Free eight-voice subtractive synth for Mac and Windows: AU, VST3 a
 <h3>Oscillators</h3>
 <p>Each oscillator has a continuously variable waveform, from triangle through sawtooth and square to a narrow pulse. The sub oscillator generates a square wave one octave below Oscillator 1.</p>
 <p>Oscillator 2 has two tuning controls. Frequency sets a musical interval of up to seven semitones in either direction. Beat Freq adds a fixed offset from −3.5 to +3.5 Hz.</p>
-<p>A dedicated pink noise generator captures the character of the original instrument’s analog noise source, with its own mixer channel, modulation routing and nonlinear saturation.</p>
+<p>A dedicated pink noise generator captures the character of the Subsequent 37’s analog noise source, with its own mixer channel, modulation routing and nonlinear saturation.</p>
 </article>
 <article>
 <a href="media/filter.webp" aria-label="Enlarge filter controls"><img src="media/filter.webp" width="2000" height="1368" loading="lazy" alt="Filter cutoff, resonance, MultiDrive and the four slope settings beside the envelope controls"></a>
 <h3>Filter and MultiDrive</h3>
 <p>The low-pass ladder filter offers slopes of 6, 12, 18 and 24 dB per octave. Resonance emphasizes frequencies around the cutoff.</p>
-<p>MultiDrive sits between the filter and amplifier. We modeled the saturation of the original synth’s OTA and FET stages by combining asymmetric soft clipping with a differential-pair response. As drive increases, the model limits the output more aggressively. It runs at four times the sample rate to reduce aliasing.</p>
+<p>MultiDrive sits between the filter and amplifier. We modeled the saturation of the Subsequent 37’s OTA and FET stages by combining asymmetric soft clipping with a differential-pair response. As drive increases, the model limits the output more aggressively. It runs at four times the sample rate to reduce aliasing.</p>
 </article>
 <article>
 <a href="media/modulation.webp" aria-label="Enlarge modulation controls"><img src="media/modulation.webp" width="1528" height="1368" loading="lazy" alt="Modulation controls for rate, waveform, pitch amount, filter amount and destination"></a>
@@ -90,7 +90,7 @@ description: "Free eight-voice subtractive synth for Mac and Windows: AU, VST3 a
 <section class="walk wrap" aria-label="Playing and arranging">
 <article class="pair">
 <div><h2 class="tag"><b>03</b> Voices</h2>
-<p class="desc">Substansive defaults to the original hardware’s single-voice Mono architecture. In Duo mode, the two oscillators can play different pitches while sharing one filter, amplifier and pair of envelopes.</p>
+<p class="desc">Substansive defaults to the Subsequent 37’s single-voice Mono architecture. In Duo mode, the two oscillators can play different pitches while sharing one filter, amplifier and pair of envelopes.</p>
 <p class="desc">Substansive adds eight-voice polyphony and unison. In Poly mode, each note has its own filter, amplifier and envelopes. Mono and Poly both support stacks of two or four voices per note, with adjustable detune and stereo spread. <a class="more" href="/blog/minimoog-vs-subsequent-37-software-synth/">Hear Mono, Duo and Poly side by side</a></p></div>
 <div class="shots">
 <a href="media/voice-modes.webp" aria-label="Enlarge the voice modes"><img src="media/voice-modes.webp" width="1690" height="390" loading="lazy" alt="The Voices page with Poly selected, Unison at 2x, and knobs for Unison Detune, Unison Spread and Voice Spread"></a>
@@ -108,22 +108,46 @@ description: "Free eight-voice subtractive synth for Mac and Windows: AU, VST3 a
 <a href="media/effects.webp" aria-label="Enlarge the effects rack"><img src="media/effects.webp" width="4000" height="666" loading="lazy" alt="Transparent Overdrive, Chorus, Delay and Reverb in the four effects slots"></a>
 </article>
 </section>
+<section class="wrap pair" id="subsequent-37" aria-labelledby="compare-title">
+<div><h2 class="tag" id="compare-title"><b>06</b> A Subsequent 37 emulation</h2>
+<p class="desc">Most Moog-style VSTs model the Minimoog. Substansive follows the Moog Subsequent 37, the successor to the Sub 37, and adds things the hardware doesn’t have.</p>
+<p class="desc"><a class="more" href="/blog/best-moog-style-synth-plugins-2026/">Compare the best free and paid Moog-style plug-ins</a></p></div>
+<div class="compare">
+<table>
+<thead><tr><th scope="col">Feature</th><th scope="col">Moog Subsequent 37</th><th scope="col">Substansive</th></tr></thead>
+<tbody>
+<tr><th scope="row">Format</th><td>Analog hardware</td><td>VST3, Audio Unit, standalone</td></tr>
+<tr><th scope="row">Oscillators</th><td>2, plus a square sub</td><td>2, plus a square sub</td></tr>
+<tr><th scope="row">Ladder filter</th><td>6, 12, 18, 24 dB</td><td>6, 12, 18, 24 dB</td></tr>
+<tr><th scope="row">Drive</th><td>MultiDrive</td><td>Modeled MultiDrive</td></tr>
+<tr><th scope="row">Envelopes</th><td>2, looping</td><td>2, looping</td></tr>
+<tr><th scope="row">Modulation</th><td>2 buses</td><td>2 buses</td></tr>
+<tr><th scope="row">Sequencer</th><td>64 steps</td><td>64 steps</td></tr>
+<tr><th scope="row">Notes at once</th><td>1, or 2 in Duo</td><td>1, 2 in Duo, up to 8 in Poly</td></tr>
+<tr><th scope="row">Unison</th><td>No</td><td>2 or 4 voices per note</td></tr>
+<tr><th scope="row">Effects</th><td>No</td><td>4 slots</td></tr>
+</tbody>
+</table>
+<p class="fine">Substansive is an independent product. Moog, Minimoog and Subsequent 37 are trademarks of Moog Music, which has no connection with Moonquake and does not endorse Substansive.</p>
+</div>
+</section>
 <section class="wrap pair" id="faq" aria-labelledby="faq-title">
-<div><h2 class="tag" id="faq-title"><b>06</b> FAQ</h2></div>
+<div><h2 class="tag" id="faq-title"><b>07</b> FAQ</h2></div>
 <div class="questions">
 {% set faqHtml %}
 <details open><summary>Is Substansive really free?</summary><p>Yes. From version 1.0.2 onward, every feature is free forever. You can play, save sounds and reopen projects offline without an account or a licence.</p></details>
+<details><summary>Is Substansive a Moog Subsequent 37 emulation?</summary><p>Yes. The panel, signal path and modulation follow the Moog Subsequent 37, including its ladder filter, MultiDrive, looping envelopes and two-note Duo mode. The polyphony, unison and effects are our additions, so it isn’t a strict clone. Here is <a href="/blog/minimoog-vs-subsequent-37-software-synth/">how that design differs from a Minimoog</a>.</p><p>Substansive is an independent product, not made or endorsed by Moog Music.</p></details>
+<details><summary>Is there a free Moog Sub 37 VST or emulator?</summary><p>Yes. Substansive is a free VST3 and Audio Unit plug-in that follows the Subsequent 37, the successor to the Sub 37, which shares the same basic design. Moog’s own Sub 37 and Subsequent 37 plug-ins are editors that control the hardware and make no sound themselves.</p><p>There are other free Moog-style synths too, including Minimoog emulations. We compare them in <a href="/blog/best-moog-style-synth-plugins-2026/">the best Moog-style synth plug-ins</a>.</p></details>
 <details><summary>What does the $39 supporter licence do?</summary><p>It’s a one-time purchase that helps fund development. Activate it under Moonquake to see Supporter Edition and a thank-you. Everyone gets the same instrument.</p></details>
 <details><summary>What if my old trial expired?</summary><p>Install <a href="#top">version 1.0.2 or later</a> and reopen your project. Playback works again without activation. If you already bought a licence, the update recognizes it on the same computer.</p></details>
 <details><summary>Can I release music made with Substansive?</summary><p>Yes. You can use the factory sounds and your own patches in commercial recordings and live performances. You keep the rights to your music. See the <a href="/legal/substansive-terms/">terms of use</a> for details.</p></details>
-<details><summary>What hardware is Substansive modeled on?</summary><p>The panel, signal path and modulation follow the Moog Subsequent 37, a two-oscillator analog synth with a two-note Duo mode. The polyphony, unison and effects are our additions. Here is <a href="/blog/minimoog-vs-subsequent-37-software-synth/">how that design differs from a Minimoog</a>.</p><p>Substansive is an independent product. Moog and Subsequent 37 are trademarks of Moog Music, which has no connection with Moonquake and does not endorse Substansive.</p></details>
 <details><summary>Which systems and plug-in formats does it support?</summary><p>On a Mac, Substansive runs as an Audio Unit, a VST3 plug-in and a standalone app on macOS 12 or later, on Apple silicon and Intel. On Windows, it runs as a VST3 plug-in and a standalone app with ASIO support on 64-bit Windows 10 or later.</p></details>
 <details><summary>Do I need a DAW or a MIDI keyboard?</summary><p>No. The standalone app lets you program and play the built-in sequencer without either. The on-screen keys are mainly a visual reference. You can click them to trigger sounds, but they offer limited control.</p><p>To get the most out of Substansive, send MIDI sequences from a DAW or play live with a MIDI controller.</p></details>
 {% endset %}{{ faqHtml | safe }}
 </div>
 </section>
 <section id="guides" class="wrap pair" aria-labelledby="guides-title">
-<div><h2 class="tag" id="guides-title"><b>07</b> Learn</h2>
+<div><h2 class="tag" id="guides-title"><b>08</b> Learn</h2>
 <p class="desc">Sound design guides with settings, close-ups and audio you can check against your own patch.</p></div>
 <ul class="guides">
 {%- for post in collections.substansive %}
@@ -132,7 +156,7 @@ description: "Free eight-voice subtractive synth for Mac and Windows: AU, VST3 a
 </ul>
 </section>
 <section id="support" class="wrap pair">
-<div><h2 class="tag"><b>08</b> Studio guide</h2>
+<div><h2 class="tag"><b>09</b> Studio guide</h2>
 <p class="desc">The manual covers installation, audio and MIDI settings, sound design, sequencing and preset management.</p>
 <div class="installers">
 <a class="primary" href="manual/">Read the manual ↗</a>
@@ -162,6 +186,9 @@ description: "Free eight-voice subtractive synth for Mac and Windows: AU, VST3 a
       "url": "{{ site.url }}/substansive/",
       "applicationCategory": "MultimediaApplication",
       "applicationSubCategory": "Software synthesizer",
+      "disambiguatingDescription": "A free, independent software emulation of the Moog Subsequent 37 analog synthesizer. Not made or endorsed by Moog Music.",
+      "keywords": "Moog Subsequent 37 emulation, Sub 37 VST, Moog-style synth plugin, free VST3 synth, free Audio Unit synth",
+      "about": { "@type": "Thing", "name": "Moog Subsequent 37" },
       "operatingSystem": "macOS 12 or later, Windows 10 or later",
       "softwareVersion": "{{ substansiveReleases.latest.version }}",
       "downloadUrl": [{% for file in substansiveReleases.downloads %}"{{ file.downloadUrl }}"{% if not loop.last %}, {% endif %}{% endfor %}],
@@ -179,6 +206,7 @@ description: "Free eight-voice subtractive synth for Mac and Windows: AU, VST3 a
         "{{ site.url }}/substansive/media/effects.webp"
       ],
       "featureList": [
+        "Panel, signal path and modulation modeled on the Moog Subsequent 37",
         "Audio Unit, VST3 and standalone on macOS, VST3 and standalone with ASIO on Windows",
         "Two oscillators with continuously variable waveforms, a sub oscillator and pink noise",
         "Low-pass ladder filter with 6, 12, 18 and 24 dB per octave slopes, resonance and MultiDrive",

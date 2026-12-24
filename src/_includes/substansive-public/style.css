@@ -160,3 +160,15 @@ h1{font-size:14.5vw;margin-bottom:22px}
  .patches small{display:block;margin-bottom:5px}
  .patches i{position:absolute;right:10px;top:11px}
 }
+
+/* Hardware comparison */
+#subsequent-37{border-bottom:1px solid var(--line)}
+#subsequent-37 .desc+.desc{margin-top:1em}
+#subsequent-37 .more{color:var(--fg);text-decoration:underline;text-underline-offset:4px}
+.compare{min-width:0}
+.compare table{width:100%;border-collapse:collapse;font-size:clamp(15px,1.2vw,18px);line-height:1.4}
+.compare :is(th,td){text-align:left;vertical-align:top;font-weight:400;padding:14px 16px 14px 0;border-bottom:1px solid var(--line);color:var(--soft)}
+.compare thead th{font-weight:500;color:var(--fg)}
+.compare td:last-child{color:var(--fg);padding-right:0}
+.compare .fine{margin-top:20px;font-size:13px;color:var(--soft);max-width:60ch}
+@media(max-width:560px){.compare table{font-size:14px}.compare :is(th,td){padding:11px 10px 11px 0}}
