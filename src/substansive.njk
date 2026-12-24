@@ -25,7 +25,7 @@ description: "Free eight-voice subtractive synth for Mac and Windows: AU, VST3 a
 <meta name="twitter:image" content="{{ site.url }}/images/og-substansive.png">
 <link rel="icon" href="assets/app-icon.png" type="image/png">
 <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-<link rel="stylesheet" href="style.css?v=6"><script src="player.js?v=4" defer></script></head>
+<link rel="stylesheet" href="style.css?v=7"><script src="player.js?v=4" defer></script></head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap"><a href="/" class="brand" aria-label="Moonquake home"><img src="assets/icon.svg" width="30" height="30" alt="">Moonquake</a>
@@ -48,6 +48,7 @@ description: "Free eight-voice subtractive synth for Mac and Windows: AU, VST3 a
 <figure class="film wrap">
 <video muted loop playsinline preload="none" width="2000" height="934" poster="media/automation.jpg" src="media/automation.mp4" aria-label="Six controls moving on the Substansive front panel"></video>
 </figure>
+<p class="desc made wrap">The whole instrument is modeled and lit in 3D. We rendered the panel 8,000 pixels wide and every knob at 193 angles, so the light moves across the metal as you turn it. Keys go down when you play. It should feel like sitting down at the synth.</p>
 <section id="listen" class="wrap pair">
 <div><h2 class="tag"><b>01</b> Demo track</h2>
 <p class="desc">Every sound in this track comes from Substansive. Find all ten presets in the Library at E02–E11.</p></div>
@@ -79,7 +80,7 @@ description: "Free eight-voice subtractive synth for Mac and Windows: AU, VST3 a
 <article>
 <a href="media/modulation.webp" aria-label="Enlarge modulation controls"><img src="media/modulation.webp" width="1528" height="1368" loading="lazy" alt="Modulation controls for rate, waveform, pitch amount, filter amount and destination"></a>
 <h3>Modulation</h3>
-<p>Each of the two modulation buses has independent depth controls for pitch, filter cutoff and a third destination. Targets include oscillator waveforms, mixer levels, envelope times and effects.</p>
+<p>Each of the two modulation buses has independent depth controls for pitch, filter cutoff and a third destination. There are 39 programmable synth destinations, from envelope stages to mixer levels, plus 46 effect controls in each of the four effects slots.</p>
 <p>Sources include LFOs, envelopes, velocity, aftertouch and sequencer data. Each LFO runs freely or syncs to the internal clock or DAW tempo. Keyboard reset restarts the cycle on a key press. Per Voice mode lets each note run its own cycle with adjustable phase spread.</p>
 </article>
 </div>
@@ -89,8 +90,11 @@ description: "Free eight-voice subtractive synth for Mac and Windows: AU, VST3 a
 <article class="pair">
 <div><h2 class="tag"><b>03</b> Voices</h2>
 <p class="desc">Substansive defaults to the original hardware’s single-voice Mono architecture. In Duo mode, the two oscillators can play different pitches while sharing one filter, amplifier and pair of envelopes.</p>
-<p class="desc">Substansive adds eight-voice polyphony and unison. In Poly mode, each note has its own filter, amplifier and envelopes. Mono and Poly both support stacks of two or four voices per note, with adjustable detune and stereo spread.</p></div>
-<a href="media/voices.webp" aria-label="Enlarge the Voices panel"><img src="media/voices.webp" width="3380" height="444" loading="lazy" alt="Poly mode with two voices stacked on each of four notes and spread across the stereo field"></a>
+<p class="desc">Substansive adds eight-voice polyphony and unison. In Poly mode, each note has its own filter, amplifier and envelopes. Mono and Poly both support stacks of two or four voices per note, with adjustable detune and stereo spread. <a class="more" href="/blog/minimoog-vs-subsequent-37-software-synth/">Hear Mono, Duo and Poly side by side</a></p></div>
+<div class="shots">
+<a href="media/voice-modes.webp" aria-label="Enlarge the voice modes"><img src="media/voice-modes.webp" width="1690" height="390" loading="lazy" alt="The Voices page with Poly selected, Unison at 2x, and knobs for Unison Detune, Unison Spread and Voice Spread"></a>
+<a href="media/voice-pool.webp" aria-label="Enlarge the voice display"><img src="media/voice-pool.webp" width="1640" height="340" loading="lazy" alt="Four held notes with two voices each, shown at their positions between left and right"></a>
+</div>
 </article>
 <article class="pair">
 <div><h2 class="tag"><b>04</b> Sequencer</h2>
@@ -168,7 +172,8 @@ description: "Free eight-voice subtractive synth for Mac and Windows: AU, VST3 a
         "{{ site.url }}/substansive/media/oscillators.webp",
         "{{ site.url }}/substansive/media/filter.webp",
         "{{ site.url }}/substansive/media/modulation.webp",
-        "{{ site.url }}/substansive/media/voices.webp",
+        "{{ site.url }}/substansive/media/voice-modes.webp",
+        "{{ site.url }}/substansive/media/voice-pool.webp",
         "{{ site.url }}/substansive/media/grid.webp",
         "{{ site.url }}/substansive/media/effects.webp"
       ],
