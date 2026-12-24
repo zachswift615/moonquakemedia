@@ -1,0 +1,30 @@
+<section class="wrap bank" id="presets" aria-labelledby="bank-title">
+  <div class="bank-heading">
+    <h2 class="tag" id="bank-title"><b>{{ substansiveSounds.length }}</b> Factory presets</h2>
+    <div class="filters" role="group" aria-label="Filter presets">
+      {% for group in ["All","Bass","Keys","Leads","Textures","Drums"] %}
+      <button type="button" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ group }}</button>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="audition">
+    <div class="now"><small id="position"></small><strong id="patch" aria-live="polite"></strong></div>
+    <div class="controls-row">
+      <button type="button" id="prev" aria-label="Previous preset"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3h2v14H3zM17 3 6 10l11 7z"/></svg></button>
+      <button type="button" class="round" id="audition-play" aria-label="Play preset">▶</button>
+      <button type="button" id="next" aria-label="Next preset"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 3h-2v14h2zM3 3l11 7-11 7z"/></svg></button>
+    </div>
+    <div class="scrub"><canvas aria-hidden="true"></canvas><input type="range" min="0" max="1000" value="0" aria-label="Preset playback position"></div>
+    <small id="elapsed"></small>
+    <label><input type="checkbox" id="advance"> Auto-next</label>
+    <audio id="sample" preload="none"></audio>
+    <p id="sample-error" role="status"></p>
+  </div>
+  <div class="patches">
+    {% for sound in substansiveSounds %}
+    <button type="button" data-slot="{{ sound.slot }}" data-group="{{ sound.group }}" data-duration="{{ sound.seconds }}" data-peaks="{{ sound.peaks | dump }}">
+      <small>{{ sound.slot }}</small><span>{{ sound.name }}</span><i aria-hidden="true">▶</i>
+    </button>
+    {% endfor %}
+  </div>
+</section>

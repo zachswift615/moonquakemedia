@@ -1,45 +1,137 @@
 'use strict';
-const $=id=>document.getElementById(id);
-const song=$('audio'),toggle=$('play'),seek=document.querySelector('.scrub input');
-const peaks=JSON.parse(song.dataset.peaks);
-const wave=document.querySelector('canvas'), ink=wave.getContext('2d');
-const hero=document.querySelector('.film video');
-let duration=Number(song.dataset.duration);
-function time(n){return Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')}
-function draw(){
- const w=wave.clientWidth,h=wave.clientHeight,scale=window.devicePixelRatio||1;
- wave.width=Math.round(w*scale);wave.height=Math.round(h*scale);
- ink.scale(scale,scale);
- const count=Math.max(1,Math.floor(w/4)),progress=seek.value/1000;
- for(let i=0;i<count;i++){
-  let peak=0;
-  for(let k=Math.floor(i*peaks.length/count);k<Math.ceil((i+1)*peaks.length/count);k++)peak=Math.max(peak,peaks[k]);
-  const bar=Math.max(3,peak*h/100);
-  ink.fillStyle=i/count<=progress?'#ff794a':'#a49f9a';
-  ink.fillRect(i*w/count,(h-bar)/2,2.5,bar);
- }
+const $ = id => document.getElementById(id);
+const song = $('audio');
+const sample = $('sample');
+
+function time(n) {
+  return Math.floor(n / 60) + ':' + String(Math.floor(n % 60)).padStart(2, '0');
 }
-function update(){
- const now=song.currentTime||0;
- seek.value=duration?now*1000/duration:0;
- $('time').textContent=time(now)+' / '+time(duration);
- seek.setAttribute('aria-valuetext',time(now)+' of '+time(duration));draw();
+
+// Both transports use the same waveform, seeking and playback behavior.
+function player(audio, other, button, clock, note, onState = () => {}) {
+  const scrub = audio.parentElement.querySelector('.scrub');
+  const seek = scrub.querySelector('input');
+  const wave = scrub.querySelector('canvas');
+  const ink = wave.getContext('2d');
+  let peaks, duration, title;
+
+  function draw() {
+    const w = wave.clientWidth, h = wave.clientHeight, scale = window.devicePixelRatio || 1;
+    wave.width = Math.round(w * scale);
+    wave.height = Math.round(h * scale);
+    ink.scale(scale, scale);
+    const count = Math.max(1, Math.floor(w / 4));
+    for (let i = 0; i < count; i++) {
+      const start = Math.floor(i * peaks.length / count);
+      const end = Math.ceil((i + 1) * peaks.length / count);
+      const bar = Math.max(3, Math.max(...peaks.slice(start, end)) * h / 100);
+      ink.fillStyle = i / count <= seek.value / 1000 ? '#ff794a' : '#a49f9a';
+      ink.fillRect(i * w / count, (h - bar) / 2, 2.5, bar);
+    }
+  }
+
+  function update() {
+    const now = audio.currentTime || 0;
+    seek.value = duration ? now * 1000 / duration : 0;
+    clock.textContent = time(now) + ' / ' + time(Math.round(duration));
+    seek.setAttribute('aria-valuetext', time(now) + ' of ' + time(Math.round(duration)));
+    draw();
+  }
+
+  function reflect() {
+    button.textContent = audio.paused ? '▶' : 'Ⅱ';
+    button.setAttribute('aria-label', (audio.paused ? 'Play ' : 'Pause ') + title);
+    onState(!audio.paused);
+  }
+
+  function load(data, name) {
+    title = name;
+    peaks = JSON.parse(data.peaks);
+    duration = Number(data.duration);
+    note.textContent = '';
+    update();
+    reflect();
+  }
+
+  function play() {
+    other.pause();
+    note.textContent = '';
+    audio.play().catch(error => {
+      if (error.name !== 'AbortError') note.textContent = 'Playback unavailable. Try again.';
+      reflect();
+    });
+  }
+
+  button.onclick = () => audio.paused ? play() : audio.pause();
+  audio.onloadedmetadata = () => { duration = audio.duration; update(); };
+  audio.onplay = () => {
+    if (!audio.paused) other.pause();
+    reflect();
+  };
+  audio.onpause = reflect;
+  audio.ontimeupdate = update;
+  seek.oninput = () => { audio.currentTime = seek.value * duration / 1000; update(); };
+  new ResizeObserver(draw).observe(wave);
+  return { load, play };
 }
-function reflect(){
- const isPaused=song.paused;
- toggle.textContent=isPaused?'▶':'Ⅱ';
- toggle.setAttribute('aria-label',isPaused?'Play demo track':'Pause demo track');
+
+player(song, sample, $('play'), $('time'), $('note')).load(song.dataset, 'demo track');
+
+const pads = [...document.querySelectorAll('.patches button')];
+const filters = [...document.querySelectorAll('.filters button')];
+let queue = pads;
+let current;
+const audition = player(sample, song, $('audition-play'), $('elapsed'), $('sample-error'), playing => {
+  current.querySelector('i').textContent = playing ? 'Ⅱ' : '▶';
+  current.setAttribute('aria-label', (playing ? 'Pause ' : 'Play ') + $('patch').textContent);
+});
+
+function updatePosition() {
+  $('position').textContent = current.dataset.slot + ' · ' + (queue.indexOf(current) + 1) + ' / ' + queue.length;
 }
-function play(){
- $('note').textContent='';
- song.play().catch(e=>{if(e.name!=='AbortError')$('note').textContent='Playback unavailable. Try reloading the page.'});
+
+function select(pad, play) {
+  if (current) {
+    current.removeAttribute('aria-current');
+    current.removeAttribute('aria-label');
+    current.querySelector('i').textContent = '▶';
+  }
+  current = pad;
+  pad.setAttribute('aria-current', 'true');
+  const { slot } = pad.dataset;
+  const name = pad.querySelector('span').textContent;
+  $('patch').textContent = name;
+  updatePosition();
+  sample.src = 'media/presets/' + slot + '.mp3';
+  audition.load(pad.dataset, name);
+  if (play) audition.play();
 }
-toggle.onclick=()=>song.paused?play():song.pause();
-song.onloadedmetadata=()=>{duration=song.duration;update()};
-song.onplay=song.onpause=reflect;song.ontimeupdate=update;
-seek.oninput=()=>{song.currentTime=seek.value*duration/1000;update()};
-new ResizeObserver(draw).observe(wave);
-update();reflect();
+
+for (const pad of pads) {
+  pad.onclick = () => pad === current ? $('audition-play').click() : select(pad, true);
+}
+for (const filter of filters) {
+  filter.onclick = () => {
+    if (filter.getAttribute('aria-pressed') === 'true') return;
+    for (const item of filters) item.setAttribute('aria-pressed', item === filter);
+    const group = filter.textContent;
+    for (const pad of pads) pad.hidden = group !== 'All' && pad.dataset.group !== group;
+    queue = pads.filter(pad => !pad.hidden);
+    if (current.hidden) select(queue[0], !sample.paused);
+    else updatePosition();
+  };
+}
+function skip(delta) {
+  select(queue[(queue.indexOf(current) + delta + queue.length) % queue.length], true);
+}
+$('prev').onclick = () => skip(-1);
+$('next').onclick = () => skip(1);
+sample.onended = () => {
+  if (sample.ended && $('advance').checked && current !== queue.at(-1) && song.paused) skip(1);
+};
+select(queue[0], false);
+
+const hero = document.querySelector('.film video');
 // Keep the silent panel independent of the demo track.
 if(hero && 'IntersectionObserver' in window){
  const motion=matchMedia('(prefers-reduced-motion: reduce)');

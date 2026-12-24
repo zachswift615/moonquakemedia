@@ -106,3 +106,57 @@ h1{font-size:14.5vw;margin-bottom:22px}
 
 @media(min-width:881px){.intro .installers{margin-top:0}.intro-text{max-width:340px}.intro .primary{width:100%;justify-content:space-between}}
 @media(max-width:560px){.installers .primary{width:100%;justify-content:space-between}}
+
+/* Factory audition panel */
+#listen{padding-bottom:clamp(32px,4vw,60px)}
+.bank{padding-bottom:clamp(60px,7vw,110px)}
+.bank-heading,.filters,.controls-row,.audition label{display:flex;align-items:center}
+.bank-heading{justify-content:space-between;flex-wrap:wrap;gap:16px;border-top:1px solid var(--line);padding:28px 0 18px}
+.bank h2{margin:0}
+.filters{gap:4px;flex-wrap:wrap}
+.filters button{color:var(--soft);padding:9px 15px;font-size:14px;border-radius:30px}
+.filters button:hover,.patches button:hover{background:#29282b;color:var(--fg)}
+.filters [aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.audition{position:sticky;top:0;z-index:2;display:grid;align-items:center;grid-template-columns:minmax(155px,1fr) auto 2fr auto auto;gap:18px;background:#1e1e21;border:1px solid #414144;border-radius:8px;padding:18px 22px}
+.now small,.patches small,.patches i{color:var(--soft)}
+.now small{display:block;color:var(--fire);margin-bottom:4px}
+.now strong{font-weight:500;letter-spacing:-.03em;font-size:18px}
+.controls-row button{width:42px;height:46px}
+.controls-row .round{width:46px;font-size:16px}
+.controls-row svg{width:17px;fill:currentColor;display:block;margin:auto}
+.controls-row button:not(.round):hover{color:var(--fire)}
+.audition .scrub{height:48px}
+.audition label{font-size:14px;gap:8px;cursor:pointer;min-height:40px}
+.audition input[type=checkbox]{accent-color:var(--fire);width:17px;height:17px;margin:0}
+#sample-error{grid-column:1/-1}
+#sample-error:empty{display:none}
+.patches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.patches button{display:flex;align-items:center;gap:14px;min-height:60px;padding:10px 16px;text-align:left;background:#19191b;border:1px solid #303033;border-radius:6px;scroll-margin-top:125px;font-size:15px}
+.patches [hidden]{display:none}
+.patches i{margin-left:auto;font:12px Arial}
+.patches button[aria-current=true]{background:#30211e;border-color:var(--fire)}
+.patches [aria-current=true] :is(i,small){color:var(--fire)}
+@media(max-width:1100px){.patches{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:880px){
+ .patches{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .audition{grid-template-columns:1fr auto 1fr;gap:8px 14px;padding:14px}
+ .audition label{grid-area:1/3;justify-self:end}
+ .audition .scrub{grid-column:1/3;height:38px}
+ #elapsed{justify-self:end}
+ .patches button{scroll-margin-top:160px}
+}
+@media(max-width:590px){
+ .filters{display:grid;grid-template-columns:repeat(3,1fr);width:100%}
+ .filters button{padding:10px 4px}
+ .audition{grid-template-columns:1fr auto;gap:6px 4px;padding:12px}
+ .audition label{grid-area:3/2;justify-self:center}
+ .audition .scrub{grid-area:2/1/3/3}
+ #elapsed{justify-self:start}
+ .now strong{font-size:15px}
+ .now small{font-size:11px}
+ .controls-row button{width:36px}
+ .patches{gap:6px}
+ .patches button{position:relative;display:block;padding:10px;font-size:14px;scroll-margin-top:195px}
+ .patches small{display:block;margin-bottom:5px}
+ .patches i{position:absolute;right:10px;top:11px}
+}
