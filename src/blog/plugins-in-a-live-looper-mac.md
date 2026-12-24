@@ -74,9 +74,9 @@ In the arrange view, a preset lane can switch a plug-in to another preset at a b
 
 LOOM comes with a synth of its own, and it has a big sibling. [Substansive](/substansive/) is the synth plug-in I make. It's free, and it runs on an instrument track like any other plug-in: as an Audio Unit or VST3 on a Mac, and as a VST3 on Windows.
 
-The two really are related. I was still building Substansive when LOOM needed a synth, so LOOM borrowed a slimmed-down subset of what was working at the time: the math behind the ladder filter, the shape of the envelopes, and the way it decides which note to play in mono. I left out the expensive parts on purpose. A looper has to run four instruments, five loops and your effects at once, and never miss a beat.
+The two really are related. I was still building Substansive when LOOM needed a synth, so LOOM borrowed a slimmed-down subset of what was working at the time: the math behind the ladder filter, the shape of the envelopes, the way it decides which note to play in mono, and plenty of other shared DNA. I left out the expensive parts on purpose. A looper has to run four instruments, five loops and your effects at once, and never miss a beat.
 
-{% blogshot "/images/blog/plugins-in-a-live-looper-mac/loom-synth.webp", "LOOM's built-in synth editor, with its oscillator page open in the editor dock", "The little sibling: LOOM's own synth." %}
+{% blogshot "/images/blog/plugins-in-a-live-looper-mac/loom-synth.webp", "LOOM's built-in synth at full screen: two oscillators, a sub and noise, the filter and its envelope, the amp envelope, voices, LFOs and an arpeggiator, with moving displays of each", "The little sibling: LOOM's own synth, at full screen. Click to enlarge." %}
 
 Later, LOOM returned the favor. Substansive's overdrive, EQ, compressor, chorus, delay and reverb all started out as LOOM's.
 
