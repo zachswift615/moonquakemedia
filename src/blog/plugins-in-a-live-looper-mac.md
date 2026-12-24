@@ -26,7 +26,7 @@ A plug-in that fails its scan goes on a blocklist with the reason, and LOOM does
 
 **On a loop track.** Put a reverb or a delay on a loop track. The plug-in processes the loop as it plays, so you can change it later without re-recording anything.
 
-**As an instrument.** On an instrument track, choose a plug-in synth in place of LOOM's own instrument. You play it live from your MIDI keyboard or controller, and the track loops what you played. If you need one to start with, [Substansive](/substansive/) is a synth I make that is free on Mac and Windows, and it can [play the drums too](/blog/how-to-make-drum-sounds-on-a-synth/).
+**As an instrument.** On an instrument track, choose a plug-in synth in place of LOOM's own instrument. You play it live from your MIDI keyboard or controller, and the track loops what you played. If you need one to start with, [try Substansive](#substansive-the-built-in-synths-big-sibling), a free synth I make.
 
 Each track and input has eight effect slots, and you can mix plug-ins with LOOM's own effects in the same chain.
 
@@ -69,6 +69,27 @@ A rack saves a whole effects chain, plug-ins and LOOM effects together, with eve
 In the arrange view, a preset lane can switch a plug-in to another preset at a bar, so a song can go from a clean amp to a lead tone on the chorus without you touching anything. LOOM loads the plug-ins a song needs when you open it, never while it plays.
 
 {% blogshot "/images/blog/plugins-in-a-live-looper-mac/looper.png", "LOOM's looper view with three instrument tracks playing, ValhallaVintageVerb's own window open over the track strips, and the side panel's macros on the right", "Loops playing with a plug-in window open." %}
+
+<h2 id="substansive-the-built-in-synths-big-sibling">Substansive, the built-in synth's big sibling</h2>
+
+LOOM comes with a synth of its own, and it has a big sibling. [Substansive](/substansive/) is the synth plug-in I make. It's free, and it runs on an instrument track like any other plug-in: as an Audio Unit or VST3 on a Mac, and as a VST3 on Windows.
+
+The two really are related. I was still building Substansive when LOOM needed a synth, so LOOM borrowed a slimmed-down subset of what was working at the time: the math behind the ladder filter, the shape of the envelopes, and the way it decides which note to play in mono. I left out the expensive parts on purpose. A looper has to run four instruments, five loops and your effects at once, and never miss a beat.
+
+{% blogshot "/images/blog/plugins-in-a-live-looper-mac/loom-synth.webp", "LOOM's built-in synth editor, with its oscillator page open in the editor dock", "The little sibling: LOOM's own synth." %}
+
+Later, LOOM returned the favor. Substansive's overdrive, EQ, compressor, chorus, delay and reverb all started out as LOOM's.
+
+{% blogshot "/images/blog/plugins-in-a-live-looper-mac/substansive.webp", "Substansive's 3D front panel, with sections for the arpeggiator, two modulation buses, oscillators, mixer, filter and envelopes above a keyboard", "The big sibling: Substansive. Click to open it at full size." %}
+
+Here's how I'd choose between them:
+
+- **LOOM's synth** is quick and light. It has two oscillators, a filter, two LFOs, an arpeggiator and eight voices, and it's always there, on any computer you open the song on.
+- **Substansive** is for when the sound is the point. You get four filter slopes, MultiDrive, two modulation buses with more than 80 destinations, a two-note Duo mode, a 64-step sequencer and effects inside the patch.
+
+Start a part on the built-in synth if you like. When you switch the track to Substansive, the loop keeps its notes and plays them on the new instrument.
+
+If you want something to try first, I made a [whole drum kit](/blog/how-to-make-drum-sounds-on-a-synth/) and a [fat bass](/blog/how-to-make-a-moog-style-bass-patch/) with it, step by step.
 
 ## When a plug-in crashes
 
