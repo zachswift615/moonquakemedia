@@ -102,15 +102,25 @@ Moog does ship software with the hardware, but it is an editor. It controls the 
 
 A monophonic synth that Dubspot describes as a Sub 37 and Subsequent 37 emulation, with two oscillators, a sub, noise, four filter slopes and an arpeggiator. It is for macOS only, and it leaves out Duo mode and the sequencer. There is a 14-day trial.
 
+The interface is a flat, illustrated panel in weathered blue-green with cream knobs. It keeps the hardware's sections in the hardware's order, so if you know the real one you can find your way around it at once.
+
+{% blogshot "/images/blog/best-moog-style-synth-plugins-2026/vintagesub.webp", "Dubspot VintageSub's panel: a weathered blue-green face with cream knobs, laid out from arpeggiator and glide through modulation, oscillators, mixer and filter to envelopes", "VintageSub. Image: <a href=\"https://www.dubspot.com/vintagesub\">Dubspot</a>. Click to enlarge." %}
+
 ### Konsequent 73 (free)
 
 An open source synth with two-note Duo, both looping envelopes, both modulation buses, an arpeggiator, a 64-step sequencer and a reverb. It runs on Mac, Windows, Linux and even Akai's MPC hardware. If you want to stay close to the hardware's voice count, or you are on Linux, try it.
+
+Its panel goes its own way. The sections are rearranged, the knobs are color-coded by job, and a second row brings out settings that the hardware keeps in menus. That is a practical idea, and everything is in view at once. It looks like a well-organized plug-in more than a piece of hardware.
+
+{% blogshot "/images/blog/best-moog-style-synth-plugins-2026/konsequent-73.webp", "Konsequent 73's panel: dark grey with wood ends, red filter knobs, blue envelope knobs and blue displays, with a second row for envelope extras, reverb, modulation control and the sequencer", "Konsequent 73. Image: <a href=\"https://github.com/swtdr34mz-afk/Konsequent-37\">the Konsequent project</a>. Click to enlarge." %}
 
 ### Substansive (free)
 
 This is mine. The panel, the signal path and the modulation follow the Subsequent 37. Then it keeps going where the hardware stops.
 
-{% blogshot "/images/blog/best-moog-style-synth-plugins-2026/panel.webp", "The Substansive front panel with sections for the arpeggiator, glide, two modulation buses, two oscillators, mixer, filter, envelopes and output above a keyboard", "Substansive. Click to open the panel at full size." %}
+I went all in on the interface. The whole instrument is modeled and lit in 3D, from the brushed knob caps to the wooden sides, and rendered at 8,000 pixels wide so it stays sharp when you zoom in. Each knob is rendered at 193 separate angles, so the light moves across it as you turn. The keys go down when you play and the wheels roll. The idea is that you feel like you are sitting down at the synth, not filling in a form.
+
+{% blogshot "/images/blog/best-moog-style-synth-plugins-2026/panel.webp", "The Substansive front panel with sections for the arpeggiator, glide, two modulation buses, two oscillators, mixer, filter, envelopes and output above a keyboard", "Substansive, with the same sections in the same places as the hardware. Click to open it at full size." %}
 
 What it takes from the hardware:
 
@@ -129,9 +139,11 @@ What it adds:
 
 {% blogshot "/images/blog/best-moog-style-synth-plugins-2026/voices-pool.webp", "Substansive's voice display showing four notes with two voices each, spread from left to right", "Four notes in Poly with two voices stacked on each." %}
 
-**Where it is weaker:** it is new, and it is not a Minimoog. There is no third oscillator, so the classic three-saw lead takes unison instead. There is no AAX version for Pro Tools and no Linux version. If the Model D is the sound in your head, get one of the plug-ins above.
+**What is still to come:** the Subsequent 37 lets you point a modulation bus at almost anything, with 88 choices on its programmable list. Substansive does not have all of those yet. It has 39 for the synth itself, including the envelope stages, oscillator tuning, mixer levels, resonance and drive, and more are on the way.
 
-**Price:** free, for commercial work too, with every feature and no account. There is an optional $39 supporter licence that unlocks nothing. You can read [the whole manual](/substansive/manual/) before you install it.
+What it has that the hardware cannot is the effects. Most of their controls are destinations too, 46 of them, in every one of the four slots. So an LFO can sweep an EQ band, or an envelope can open up a delay. Add those in and there are 85 different things to modulate, which puts it almost level by a different route.
+
+**Price:** free, for commercial work too, with every feature and no account. There is an optional $39 supporter licence. It doesn't unlock anything. It is just a way to support development if you choose to. You can read [the whole manual](/substansive/manual/) before you install it.
 
 I wrote a separate post about [what changes between a Minimoog and a Subsequent 37](/blog/minimoog-vs-subsequent-37-software-synth/), with audio.
 
