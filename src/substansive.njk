@@ -25,7 +25,8 @@ description: "Free Moog Subsequent 37 emulation for Mac and Windows. A Moog-styl
 <meta name="twitter:image" content="{{ site.url }}/images/og-substansive.png">
 <link rel="icon" href="assets/app-icon.png" type="image/png">
 <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-<link rel="stylesheet" href="style.css?v=9"><script src="player.js?v=5" defer></script></head>
+<link rel="preload" href="media/automation.jpg" as="image" fetchpriority="high">
+<link rel="stylesheet" href="style.css?v=10"><script src="player.js?v=5" defer></script></head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap"><a href="/" class="brand" aria-label="Moonquake home"><img src="assets/icon.svg" width="30" height="30" alt="">Moonquake</a>
@@ -35,20 +36,27 @@ description: "Free Moog Subsequent 37 emulation for Mac and Windows. A Moog-styl
 <div><p class="tag"><i></i> Moog Subsequent 37 emulation</p>
 <h1>Substansive<span>.</span></h1></div>
 <div class="intro-text">
-<p class="desc lede">A free software emulation of the Moog Subsequent 37 for Mac and Windows. It has the ladder filter, two looping envelopes, two modulation buses and a 64-step sequencer, then adds eight-voice polyphony and four effects slots. Runs as an Audio Unit, a VST3 plug-in or on its own.</p>
+<p class="desc lede">A free Moog-style synth for Mac and Windows. AU, VST3 and standalone.</p>
 <div class="installers">
 {% for file in substansiveReleases.downloads %}
 <a class="primary" href="{{ file.downloadUrl }}">{% if file.isTrial %}{{ file.platform }} trial{% else %}Download for {{ file.platform }}{% endif %} <span>{{ file.version }} ↓</span></a>
 {% endfor %}
-{% include "substansive-purchase.njk" %}
-</div>
-<div class="release-meta"><span>Free forever from v1.0.2</span><a href="version/">All versions ↗</a></div>
-<a class="listen-link" href="#listen">▶ Listen to the demo and {{ substansiveSounds.length }} presets</a></div>
+</div></div>
 </section>
 <figure class="film wrap">
 <video muted loop playsinline preload="none" width="2000" height="934" poster="media/automation.jpg" src="media/automation.mp4" aria-label="Six controls moving on the Substansive front panel"></video>
 </figure>
-<p class="desc made wrap">The whole instrument is modeled and lit in 3D. We rendered the panel 8,000 pixels wide and every knob at 193 angles, so the light moves across the metal as you turn it. Keys go down when you play. It should feel like sitting down at the synth.</p>
+<section class="about wrap" aria-label="About Substansive">
+<div class="about-text">
+<p class="desc">Substansive is a free software emulation of the Moog Subsequent 37. It has the ladder filter, two looping envelopes, two modulation buses and a 64-step sequencer, then adds eight-voice polyphony and four effects slots. It also imports Sub 37 and Subsequent 37 presets.</p>
+<p class="desc">The whole instrument is modeled and lit in 3D. We rendered the panel 8,000 pixels wide and every knob at 193 angles, so the light moves across the metal as you turn it. Keys go down when you play. It should feel like sitting down at the synth.</p>
+</div>
+<div class="about-links">
+<a class="listen-link" href="#listen">▶ Listen to the demo and {{ substansiveSounds.length }} presets</a>
+<div class="installers">{% include "substansive-purchase.njk" %}</div>
+<div class="release-meta"><span>Free forever from v1.0.2</span><a href="version/">All versions ↗</a></div>
+</div>
+</section>
 <section id="listen" class="wrap pair">
 <div><h2 class="tag"><b>01</b> Demo track</h2>
 <p class="desc">Every sound in this track comes from Substansive. Find all ten presets in the Library at E02–E11.</p></div>
