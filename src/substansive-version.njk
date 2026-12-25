@@ -29,6 +29,14 @@ permalink: /substansive/version/index.html
 <article id="v{{ release.version }}">
 <p class="tag">{{ release.date }}</p>
 <h3>Substansive {{ release.version }}</h3>
+{% if release.version == "1.3.0" %}
+<h3>Import Moog Sub 37 and Subsequent 37 presets</h3>
+<p>Choose <strong>Import</strong> in the Library or drop in SysEx (.syx) files. You can import individual presets or banks of up to 256 sounds. Search for <strong>Sub37</strong> to find your copies.</p>
+<p>Some patches sound different from the hardware. Start at low volume and check the import report and Patch Notes for settings that were approximated or skipped.</p>
+<h3>Smoother waveform morphing</h3>
+<p>Turn <strong>Wave</strong> on either oscillator to sweep continuously from saw through square into a narrow pulse. Knob movements and automation now glide between settings while fast pulse-width modulation keeps its timing. If you used Wave sweeps in an existing project, listen back before your next bounce. The transition can sound different.</p>
+
+{% endif %}
 {% if release.version == "1.2.0" %}
 <h3>Smoother cutoff sweeps</h3>
 <p>Dragging Cutoff now glides between knob positions. An 8 ms ramp also smooths cutoff changes from MIDI and host automation. Envelopes, keyboard tracking and modulation keep their timing.</p>
